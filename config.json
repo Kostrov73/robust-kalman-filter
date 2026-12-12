@@ -1,0 +1,43 @@
+
+{
+  "data": {
+    "csv_path": "data/electric_motor_temperature.csv"
+  },
+  "columns": {
+    "profile_id": "profile_id",
+    "temperature": "stator_winding",
+    "coolant": "coolant",
+    "i_d": "i_d",
+    "i_q": "i_q",
+    "time": null
+  },
+  "split": {
+    "train": 0.70,
+    "validation": 0.15,
+    "test": 0.15,
+    "random_seed": 42
+  },
+  "filter": {
+    "delta": 2.5,
+    "initial_covariance": 10.0,
+    "q_floor": 1e-6,
+    "r_to_q_ratio": 0.25
+  },
+  "experiment": {
+    "outlier_rates": [0.0, 0.01, 0.05, 0.10, 0.20],
+    "outlier_types": [
+      "impulsive",
+      "gaussian_contamination",
+      "student_t"
+    ],
+    "ordinary_noise_scale": 0.25,
+    "impulse_scale": 8.0,
+    "gaussian_contamination_scale": 8.0,
+    "student_t_df": 2.5,
+    "repetitions": 3,
+    "random_seed": 123
+  },
+  "sensitivity": {
+    "deltas": [1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0, 6.0, 8.0]
+  }
+}

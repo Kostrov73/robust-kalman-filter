@@ -19,10 +19,8 @@ from src.preprocessing import (
 )
 from src.thermal_model import ThermalModel
 from src.kalman_filter import kalman_filter
-from src.robust_kalman import huber_robust_kalman
-from src.noise_generator import (
-    contaminate_measurements
-)
+from src.correntropy_kalman import correntropy_kalman
+from src.noise_generator import contaminate_measurements
 from src.metrics import calculate_metrics
 from src.plotting import (
     plot_example,
@@ -55,6 +53,7 @@ def run(config_path=None):
 
     profiles = profile_to_arrays(df)
 
+    # Разбиение по целым профилям
     split = config["split"]
 
     train_ids, val_ids, test_ids = split_profile_ids(
@@ -83,6 +82,24 @@ def run(config_path=None):
 
     fcfg = config["filter"]
 
+    if "correntropy_h" not in fcfg:
+        raise KeyError(
+            "В config.json отсутствует параметр "
+            "'correntropy_h' в разделе 'filter'."
+        )
+
+    correntropy_h = float(fcfg["correntropy_h"])
+
+    if (
+        not np.isfinite(correntropy_h)
+        or correntropy_h <= 0
+    ):
+        raise ValueError(
+            "filter.correntropy_h должен быть "
+            "положительным конечным числом."
+        )
+
+    # Обучение тепловой модели только на Train
     model = ThermalModel.fit(
         train,
         q_floor=fcfg["q_floor"],
@@ -109,7 +126,9 @@ def run(config_path=None):
     ecfg = config["experiment"]
 
     rows = []
-    example_saved = False
+
+    # Сохраняем по одному примеру для каждого типа шума
+    examples_saved = set()
 
     for outlier_type in ecfg["outlier_types"]:
 
@@ -121,6 +140,7 @@ def run(config_path=None):
 
                 for profile_id, p in test.items():
 
+                    # Детерминированный seed для воспроизводимости
                     seed = (
                         int(ecfg["random_seed"])
                         + repetition * 100003
@@ -158,6 +178,8 @@ def run(config_path=None):
                         1e-6
                     )
 
+                    # Одна последовательность измерений
+                    # для обоих алгоритмов
                     measurements, outlier_mask = (
                         contaminate_measurements(
                             reference,
@@ -169,6 +191,10 @@ def run(config_path=None):
                         )
                     )
 
+                    # ---------------------------------
+                    # 1. Classical Kalman Filter
+                    # ---------------------------------
+
                     kf, kf_innov, kf_time = kalman_filter(
                         measurements,
                         p["coolant"],
@@ -177,26 +203,84 @@ def run(config_path=None):
                         fcfg["initial_covariance"]
                     )
 
-                    rkf, rkf_innov, weights, rkf_time = (
-                        huber_robust_kalman(
+                    # ---------------------------------
+                    # 2. Correntropy-based Kalman Filter
+                    # ---------------------------------
+
+                    ckf, ckf_innov, weights, ckf_time = (
+                        correntropy_kalman(
                             measurements,
                             p["coolant"],
                             p["p_proxy"],
                             model,
-                            fcfg["delta"],
-                            fcfg["initial_covariance"]
+                            h=correntropy_h,
+                            initial_covariance=(
+                                fcfg["initial_covariance"]
+                            )
                         )
                     )
 
-                    for method, estimate, runtime in [
-                        ("KF", kf, kf_time),
-                        ("Huber-RKF", rkf, rkf_time)
-                    ]:
+                    # Первый вес соответствует начальной
+                    # оценке, а не отдельному обновлению.
+                    effective_weights = (
+                        weights[1:]
+                        if len(weights) > 1
+                        else weights
+                    )
+
+                    if len(effective_weights) > 0:
+                        mean_weight = float(
+                            np.mean(effective_weights)
+                        )
+
+                        min_weight = float(
+                            np.min(effective_weights)
+                        )
+
+                        fraction_below_05 = float(
+                            np.mean(effective_weights < 0.5)
+                        )
+
+                        fraction_below_01 = float(
+                            np.mean(effective_weights < 0.1)
+                        )
+                    else:
+                        mean_weight = np.nan
+                        min_weight = np.nan
+                        fraction_below_05 = np.nan
+                        fraction_below_01 = np.nan
+
+                    # ---------------------------------
+                    # Сравнение метрик
+                    # ---------------------------------
+
+                    methods = [
+                        ("KF", kf, kf_time, None),
+                        (
+                            "Correntropy-KF",
+                            ckf,
+                            ckf_time,
+                            weights
+                        )
+                    ]
+
+                    for method, estimate, runtime, method_weights in methods:
 
                         metrics = calculate_metrics(
                             reference,
                             estimate
                         )
+
+                        if method_weights is None:
+                            weight_mean = np.nan
+                            weight_min = np.nan
+                            weight_fraction_below_05 = np.nan
+                            weight_fraction_below_01 = np.nan
+                        else:
+                            weight_mean = mean_weight
+                            weight_min = min_weight
+                            weight_fraction_below_05 = fraction_below_05
+                            weight_fraction_below_01 = fraction_below_01
 
                         rows.append({
                             "profile_id": profile_id,
@@ -208,12 +292,25 @@ def run(config_path=None):
                             "outlier_count": int(
                                 outlier_mask.sum()
                             ),
+                            "correntropy_h": correntropy_h,
+                            "mean_weight": weight_mean,
+                            "min_weight": weight_min,
+                            "fraction_weight_below_0_5": (
+                                weight_fraction_below_05
+                            ),
+                            "fraction_weight_below_0_1": (
+                                weight_fraction_below_01
+                            ),
                             **metrics
                         })
 
+                    # ---------------------------------
+                    # Графики примеров
+                    # ---------------------------------
+
                     if (
-                        not example_saved
-                        and rate == 0.10
+                        np.isclose(float(rate), 0.10)
+                        and outlier_type not in examples_saved
                     ):
 
                         plot_example(
@@ -224,15 +321,20 @@ def run(config_path=None):
                             reference,
                             measurements,
                             kf,
-                            rkf,
+                            ckf,
                             weights,
                             (
                                 f"Профиль {profile_id}; "
-                                f"{outlier_type}; выбросы=10%"
+                                f"{outlier_type}; выбросы=10%; "
+                                f"h={correntropy_h}"
                             )
                         )
 
-                        example_saved = True
+                        examples_saved.add(outlier_type)
+
+    # ---------------------------------
+    # Сохранение результатов
+    # ---------------------------------
 
     results = pd.DataFrame(rows)
 
@@ -255,6 +357,16 @@ def run(config_path=None):
         P95AE=("P95AE", "mean"),
         MaxAE=("MaxAE", "mean"),
         runtime_sec=("runtime_sec", "mean"),
+        mean_weight=("mean_weight", "mean"),
+        mean_min_weight=("min_weight", "mean"),
+        fraction_weight_below_0_5=(
+            "fraction_weight_below_0_5",
+            "mean"
+        ),
+        fraction_weight_below_0_1=(
+            "fraction_weight_below_0_1",
+            "mean"
+        ),
         n_profile_runs=("profile_id", "count")
     )
 
@@ -272,11 +384,20 @@ def run(config_path=None):
         plots_dir
     )
 
+    # ---------------------------------
+    # Манифест эксперимента
+    # ---------------------------------
+
     manifest = {
         "train_profile_ids": sorted(train_ids),
         "validation_profile_ids": sorted(val_ids),
         "test_profile_ids": sorted(test_ids),
         "model": model.to_dict(),
+        "algorithm_comparison": [
+            "KF",
+            "Correntropy-KF"
+        ],
+        "correntropy_h": correntropy_h,
         "config": config
     }
 
@@ -290,7 +411,7 @@ def run(config_path=None):
     )
 
     print(
-        f"Эксперимент завершён. "
+        "Эксперимент завершён. "
         f"Результаты: {results_dir}"
     )
 

@@ -26,9 +26,9 @@ def _load_csv_if_nonempty(path: Path) -> pd.DataFrame | None:
 def plot_summary_vs_rate(
     summary_df: pd.DataFrame,
     out_dir: Path,
-    target_h: list[float] | None = None,
+    target_sigma: list[float] | None = None,
 ):
-    """Графики метрик (RMSE, MAE, P95AE) от доли выбросов для KF и выбранных h."""
+    """Графики метрик (RMSE, MAE, P95AE) от доли выбросов для KF и выбранных σ."""
     metrics = [
         col
         for col in ["RMSE_mean", "MAE_mean", "P95AE_mean", "MaxAE_mean"]
@@ -41,19 +41,19 @@ def plot_summary_vs_rate(
     ):
         return
 
-    all_h = sorted(
+    all_sigma = sorted(
         summary_df.loc[summary_df["method"] == "Correntropy-KF", "h"]
         .dropna()
         .unique()
     )
-    if target_h is None:
-        if len(all_h) <= 3:
-            chosen_h = all_h
+    if target_sigma is None:
+        if len(all_sigma) <= 3:
+            chosen_sigma = all_sigma
         else:
-            idx = np.linspace(0, len(all_h) - 1, 3, dtype=int)
-            chosen_h = [all_h[i] for i in idx]
+            idx = np.linspace(0, len(all_sigma) - 1, 3, dtype=int)
+            chosen_sigma = [all_sigma[i] for i in idx]
     else:
-        chosen_h = [h for h in target_h if h in all_h]
+        chosen_sigma = [s for s in target_sigma if s in all_sigma]
 
     for metric in metrics:
         for noise_type, part in summary_df.groupby("noise_type"):
@@ -71,8 +71,8 @@ def plot_summary_vs_rate(
                 )
 
             ckf_part = part[part["method"] == "Correntropy-KF"]
-            for h_val in chosen_h:
-                sub = ckf_part[np.isclose(ckf_part["h"], h_val)].sort_values(
+            for sigma_val in chosen_sigma:
+                sub = ckf_part[np.isclose(ckf_part["h"], sigma_val)].sort_values(
                     "outlier_rate"
                 )
                 if not sub.empty:
@@ -80,7 +80,7 @@ def plot_summary_vs_rate(
                         sub["outlier_rate"] * 100.0,
                         sub[metric],
                         marker="o",
-                        label=f"Correntropy-KF (h={h_val:g})",
+                        label=f"Correntropy-KF (σ={sigma_val:g})",
                     )
 
             ax.set(
@@ -95,8 +95,8 @@ def plot_summary_vs_rate(
             plt.close(fig)
 
 
-def plot_sensitivity_to_h(summary_df: pd.DataFrame, out_dir: Path):
-    """Зависимость RMSE_mean от ширины ядра h при фиксированных долях выбросов."""
+def plot_sensitivity_to_sigma(summary_df: pd.DataFrame, out_dir: Path):
+    """Зависимость RMSE_mean от ширины ядра σ при фиксированных долях выбросов."""
     if "h" not in summary_df.columns or "RMSE_mean" not in summary_df.columns:
         return
 
@@ -136,15 +136,15 @@ def plot_sensitivity_to_h(summary_df: pd.DataFrame, out_dir: Path):
 
         ax.set_xscale("log")
         ax.set(
-            title=f"Влияние параметра h на RMSE_mean ({noise_type})",
-            xlabel="Ширина ядра h (логарифмическая шкала)",
+            title=f"Влияние параметра σ на RMSE_mean ({noise_type})",
+            xlabel="Ширина ядра σ (логарифмическая шкала)",
             ylabel="RMSE_mean",
         )
         ax.grid(True, alpha=0.25)
         ax.legend(ncol=2, fontsize=8)
         fig.tight_layout()
         fig.savefig(
-            out_dir / f"sensitivity_h_RMSE_{noise_type}.png", dpi=150
+            out_dir / f"sensitivity_sigma_RMSE_{noise_type}.png", dpi=150
         )
         plt.close(fig)
 
@@ -158,22 +158,22 @@ def plot_paired_comparison(paired_df: pd.DataFrame, out_dir: Path):
     if col_delta not in paired_df.columns:
         return
 
-    all_h = sorted(paired_df["h"].dropna().unique())
-    chosen_h = (
-        all_h
-        if len(all_h) <= 4
-        else [all_h[i] for i in np.linspace(0, len(all_h) - 1, 4, dtype=int)]
+    all_sigma = sorted(paired_df["h"].dropna().unique())
+    chosen_sigma = (
+        all_sigma
+        if len(all_sigma) <= 4
+        else [all_sigma[i] for i in np.linspace(0, len(all_sigma) - 1, 4, dtype=int)]
     )
 
     for noise_type, part in paired_df.groupby("noise_type"):
         fig, ax = plt.subplots(figsize=(7.5, 4.5))
-        for h_val in chosen_h:
-            sub = part[np.isclose(part["h"], h_val)].sort_values("outlier_rate")
+        for sigma_val in chosen_sigma:
+            sub = part[np.isclose(part["h"], sigma_val)].sort_values("outlier_rate")
             ax.plot(
                 sub["outlier_rate"] * 100.0,
                 sub[col_delta],
                 marker="o",
-                label=f"h={h_val:g}",
+                label=f"σ={sigma_val:g}",
             )
 
         ax.axhline(
@@ -198,15 +198,15 @@ def plot_paired_comparison(paired_df: pd.DataFrame, out_dir: Path):
     if "correntropy_win_fraction" in paired_df.columns:
         for noise_type, part in paired_df.groupby("noise_type"):
             fig, ax = plt.subplots(figsize=(7.5, 4.5))
-            for h_val in chosen_h:
-                sub = part[np.isclose(part["h"], h_val)].sort_values(
+            for sigma_val in chosen_sigma:
+                sub = part[np.isclose(part["h"], sigma_val)].sort_values(
                     "outlier_rate"
                 )
                 ax.plot(
                     sub["outlier_rate"] * 100.0,
                     sub["correntropy_win_fraction"] * 100.0,
                     marker="o",
-                    label=f"h={h_val:g}",
+                    label=f"σ={sigma_val:g}",
                 )
             ax.axhline(
                 50.0, color="gray", linestyle="--", linewidth=1.0, alpha=0.7
@@ -288,7 +288,7 @@ def generate_all_plots(
 
     if summary_df is not None:
         plot_summary_vs_rate(summary_df, out_path)
-        plot_sensitivity_to_h(summary_df, out_path)
+        plot_sensitivity_to_sigma(summary_df, out_path)
 
     if paired_df is not None:
         plot_paired_comparison(paired_df, out_path)

@@ -19,9 +19,9 @@
   },
   "filter": {
     "q_floor": 0.000001,
-    "r_to_q_ratio": 0.25,
+    "r_to_q_ratio": 0.3,
     "initial_covariance": 10.0,
-    "correntropy_h": 7.0
+    "correntropy_h": 7
   },
   "experiment": {
     "outlier_rates": [0.0, 0.01, 0.05, 0.10, 0.20],
@@ -31,9 +31,9 @@
       "student_t"
     ],
     "ordinary_noise_scale": 0.25,
-    "impulse_scale": 8.0,
+    "impulse_scale": 12.0,
     "gaussian_contamination_scale": 8.0,
-    "student_t_df": 3,
+    "student_t_df": 2.5,
     "repetitions": 3,
     "random_seed": 123
   },

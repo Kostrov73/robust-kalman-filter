@@ -133,8 +133,8 @@ def contaminate(
         df = float(student_t_df)
         if df <= 2.0:
             raise ValueError("student_t_df должен быть больше 2 для конечной дисперсии.")
-        # Нормировка обеспечивает Var(noise) = measurement_sigma**2.
-        scale = sigma * np.sqrt((df - 2.0) / df)
+
+        scale = sigma * float(impulse_sigma) * np.sqrt((df - 2.0) / df)
         measured[indices] = truth[indices] + rng.standard_t(df, count) * scale
 
     else:

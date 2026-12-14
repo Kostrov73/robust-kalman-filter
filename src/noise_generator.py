@@ -121,7 +121,7 @@ def contaminate_measurements(
                 "student_t_df должен быть больше 2."
             )
 
-        scale = sigma * 8.0 * np.sqrt((df - 2.0) / df)
+        scale = sigma * config["impulse_scale"] * np.sqrt((df - 2.0) / df)
 
         measured[indices] = (
             reference[indices]

@@ -143,8 +143,7 @@ def plot_metric_vs_rate(
 
     for metric in [
         "RMSE",
-        "MAE",
-        "P95AE"
+        "MAE"
     ]:
 
         for outlier_type, part in df.groupby(

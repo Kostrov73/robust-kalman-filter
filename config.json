@@ -24,7 +24,7 @@
     "correntropy_h": 7
   },
   "experiment": {
-    "outlier_rates": [0.0, 0.01, 0.05, 0.10, 0.20],
+    "outlier_rates": [0.0, 0.01, 0.03, 0.05, 0.10, 0.20],
     "outlier_types": [
       "impulsive",
       "gaussian_contamination",

@@ -14,7 +14,7 @@ def plot_example(
     reference,
     measurements,
     kf,
-    rkf,
+    correntropy_estimate,
     weights,
     title
 ):
@@ -25,9 +25,16 @@ def plot_example(
         exist_ok=True
     )
 
-    n = min(len(reference), 1500)
+    n = min(
+        len(reference),
+        1500
+    )
 
     x = np.arange(n)
+
+    # ---------------------------------
+    # Температурные оценки
+    # ---------------------------------
 
     fig, ax = plt.subplots(
         figsize=(12, 5)
@@ -54,8 +61,8 @@ def plot_example(
 
     ax.plot(
         x,
-        rkf[:n],
-        label="Huber-RKF"
+        correntropy_estimate[:n],
+        label="Correntropy-KF"
     )
 
     ax.set(
@@ -64,16 +71,28 @@ def plot_example(
         ylabel="Температура"
     )
 
-    ax.grid(True, alpha=0.25)
+    ax.grid(
+        True,
+        alpha=0.25
+    )
+
     ax.legend()
 
     fig.tight_layout()
     fig.savefig(path, dpi=150)
     plt.close(fig)
 
-    # Отдельный график Huber-весов
+    # ---------------------------------
+    # Диагностика correntropy-весов
+    # ---------------------------------
+
     weight_path = path.with_name(
         path.stem + "_weights.png"
+    )
+
+    weight_count = min(
+        len(weights),
+        n
     )
 
     fig, ax = plt.subplots(
@@ -81,18 +100,28 @@ def plot_example(
     )
 
     ax.plot(
-        np.arange(min(len(weights), n)),
-        weights[:n]
+        np.arange(weight_count),
+        weights[:weight_count],
+        label="Correntropy weight"
     )
 
     ax.set(
-        title="Huber weights",
+        title="Correntropy weights",
         xlabel="Индекс отсчёта",
-        ylabel="Вес"
+        ylabel="Вес измерения"
     )
 
-    ax.set_ylim(-0.03, 1.03)
-    ax.grid(True, alpha=0.25)
+    ax.set_ylim(
+        -0.03,
+        1.03
+    )
+
+    ax.grid(
+        True,
+        alpha=0.25
+    )
+
+    ax.legend()
 
     fig.tight_layout()
     fig.savefig(weight_path, dpi=150)
@@ -130,6 +159,10 @@ def plot_metric_vs_rate(
                 "method"
             ):
 
+                mpart = mpart.sort_values(
+                    "outlier_rate"
+                )
+
                 ax.plot(
                     mpart["outlier_rate"] * 100,
                     mpart[metric],
@@ -143,13 +176,19 @@ def plot_metric_vs_rate(
                 ylabel=metric
             )
 
-            ax.grid(True, alpha=0.25)
+            ax.grid(
+                True,
+                alpha=0.25
+            )
+
             ax.legend()
 
             fig.tight_layout()
 
             fig.savefig(
-                output_dir / f"{metric}_{outlier_type}.png",
+                output_dir / (
+                    f"{metric}_{outlier_type}.png"
+                ),
                 dpi=150
             )
 

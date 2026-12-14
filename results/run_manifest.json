@@ -82,6 +82,11 @@
     "Q_heuristic": 0.004360665522347325,
     "R_configured": 0.0010901663805868312
   },
+  "algorithm_comparison": [
+    "KF",
+    "Correntropy-KF"
+  ],
+  "correntropy_h": 7.0,
   "config": {
     "data": {
       "csv_path": "data/electric_motor_temperature.csv"
@@ -101,10 +106,10 @@
       "random_seed": 42
     },
     "filter": {
-      "delta": 2.5,
-      "initial_covariance": 10.0,
       "q_floor": 1e-06,
-      "r_to_q_ratio": 0.25
+      "r_to_q_ratio": 0.25,
+      "initial_covariance": 10.0,
+      "correntropy_h": 7.0
     },
     "experiment": {
       "outlier_rates": [
@@ -122,19 +127,34 @@
       "ordinary_noise_scale": 0.25,
       "impulse_scale": 8.0,
       "gaussian_contamination_scale": 8.0,
-      "student_t_df": 2.5,
+      "student_t_df": 3,
       "repetitions": 3,
       "random_seed": 123
     },
     "sensitivity": {
-      "deltas": [
+      "h_values": [
         1.0,
-        1.5,
         2.0,
-        2.5,
         3.0,
-        4.0
-      ]
+        4.0,
+        5.0,
+        7.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "outlier_types": [
+        "impulsive",
+        "gaussian_contamination",
+        "student_t"
+      ],
+      "outlier_rates": [
+        0.0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "repetitions": 3
     }
   }
 }

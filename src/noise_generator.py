@@ -110,21 +110,18 @@ def contaminate_measurements(
             )
         )
 
+    
     elif outlier_type == "student_t":
 
         df = float(config["student_t_df"])
 
-        if df <= 0:
+        if df <= 2:
             raise ValueError(
-                "student_t_df должен быть положительным."
+                "Для сравнения с Gaussian-шумом "
+                "student_t_df должен быть больше 2."
             )
 
-        if df > 2:
-            scale = sigma * np.sqrt(
-                (df - 2.0) / df
-            )
-        else:
-            scale = sigma
+        scale = sigma * np.sqrt((df - 2.0) / df)
 
         measured[indices] = (
             reference[indices]
@@ -133,6 +130,7 @@ def contaminate_measurements(
                 size=len(indices)
             ) * scale
         )
+
 
     else:
         raise ValueError(

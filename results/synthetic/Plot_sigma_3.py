@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 TARGET_SIGMA = 3.0
-CKF_COLOR = "#1f77b4"
+CKF_COLOR = "#2ca02c"
 KF_COLOR = "#ff7f0e"
 
 

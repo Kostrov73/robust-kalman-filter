@@ -1,15 +1,17 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.9.17)  16 DEC 2026 03:36
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.10.29)  16 DEC 2026 03:40
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**prez.tex
-(./prez.tex
+**./prez.tex
+(prez.tex
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-05-26>
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamer.cls
-Document Class: beamer 2026/01/22 v3.77 A class for typesetting presentations
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasemodes.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+L3 programming layer <2026-09-09>
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
+Document Class: beamer 2026/08/20 v3.78 A class for typesetting presentations
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemodes.
+sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count273
 )
@@ -17,7 +19,8 @@ Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \beamer@tempcount=\count274
 \c@beamerpauses=\count275
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasedecode.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasedecode
+.sty
 \beamer@slideinframe=\count276
 \beamer@minimum=\count277
 \beamer@decode@box=\box54
@@ -25,7 +28,7 @@ Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \beamer@commentbox=\box55
 \beamer@modecount=\count278
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
 \headdp=\dimen150
@@ -72,18 +75,19 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \beamer@toclastsection=\count297
 \beamer@tocsectionnumber=\count298
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseoptions.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoption
+s.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
 ))
 \beamer@paperwidth=\skip50
 \beamer@paperheight=\skip51
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count299
@@ -98,34 +102,41 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layouthoffset=\dimen172
 \Gm@layoutvoffset=\dimen173
 \Gm@dimlist=\toks18
-)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.t
-ex
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
 \pgfutil@everybye=\toks19
 \pgfutil@tempdima=\dimen174
 \pgfutil@tempdimb=\dimen175
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.de
-f
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
 \pgfutil@abb=\box62
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
-Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
 \pgfkeys@pathtoks=\toks20
 \pgfkeys@temptoks=\toks21
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfi
-ltered.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks22
 )))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex
 \pgf@x=\dimen176
 \pgf@xa=\dimen177
 \pgf@xb=\dimen178
@@ -139,8 +150,8 @@ ltered.code.tex
 \c@pgf@countc=\count304
 \c@pgf@countd=\count305
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.te
-x
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
 \pgfmath@dimen=\dimen184
 \pgfmath@count=\count306
 \pgfmath@box=\box63
@@ -148,56 +159,61 @@ x
 \pgfmath@stack@operand=\toks24
 \pgfmath@stack@operation=\toks25
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code
-.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basi
-c.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trig
-onometric.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rand
-om.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comp
-arison.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base
-.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.roun
-d.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc
-.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.inte
-gerarithmetics.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
-
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
 \c@pgfmathroundto@lastzeros=\count307
-))) (w:/Programs/texlive/2026/texmf-dist/tex/latex/base/size11.clo
+)))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
 File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: xetex.def on input line 106.
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
 File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
 ))
 \Gin@req@height=\dimen185
 \Gin@req@width=\dimen186
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.te
-x
-Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
 \pgf@x=\dimen187
 \pgf@y=\dimen188
 \pgf@xa=\dimen189
@@ -218,43 +234,45 @@ Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 \t@pgf@tokb=\toks27
 \t@pgf@tokc=\toks28
 \pgf@sys@id@count=\count312
- (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
-File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
 )
 Driver file for pgf: pgfsys-xetex.def
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.d
-ef
-File: pgfsys-xetex.def 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-xetex.def
+File: pgfsys-xetex.def 2026-08-01 v3.1.12 (3.1.12)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfm
-x.def
-File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2026-08-01 v3.1.12 (3.1.12)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-
-pdf.def
-File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
 )
 \pgfsys@objnum=\count313
 )))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath
-.code.tex
-File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfsyssoftpath@smallbuffer@items=\count314
 \pgfsyssoftpath@bigbuffer@items=\count315
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol
-.code.tex
-File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)) (w:/Programs/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics-cfg/color.cfg
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: xetex.def on input line 274.
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `RGB' extended on input line 1365.
 Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
@@ -264,13 +282,15 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.te
-x
-Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
- (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.c
-ode.tex
-File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@picminx=\dimen197
 \pgf@picmaxx=\dimen198
 \pgf@picminy=\dimen199
@@ -286,156 +306,161 @@ File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@zx=\dimen265
 \pgf@zy=\dimen266
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathcons
-truct.code.tex
-File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@path@lastx=\dimen267
 \pgf@path@lasty=\dimen268
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusag
-e.code.tex
-File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@shorten@end@additional=\dimen269
 \pgf@shorten@start@additional=\dimen270
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.c
-ode.tex
-File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfpic=\box64
 \pgf@hbox=\box65
 \pgf@layerbox@main=\box66
 \pgf@picture@serial@count=\count316
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphics
-tate.code.tex
-File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgflinewidth=\dimen271
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransfor
-mations.code.tex
-File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@pt@x=\dimen272
 \pgf@pt@y=\dimen273
 \pgf@pt@temp=\dimen274
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.co
-de.tex
-File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.
-code.tex
-File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproc
-essing.code.tex
-File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.c
-ode.tex
-File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfarrowsep=\dimen275
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.co
-de.tex
-File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgf@max=\dimen276
 \pgf@sys@shading@range@num=\count317
 \pgf@shadingcount=\count318
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.co
-de.tex
-File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal
-.code.tex
-File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfexternal@startupbox=\box67
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.c
-ode.tex
-File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspar
-ency.code.tex
-File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns
-.code.tex
-File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code
-.tex
-File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/utilities/xxcolor.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\xxcolor.s
+ty
 Package: xxcolor 2003/10/24 ver 0.1
 \XC@nummixins=\count319
 \XC@countmixins=\count320
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
-Package: hyperref 2026-04-24 v7.01q Hypertext links for LaTeX
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-10-09 v7.01s Hypertext links for LaTeX
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-) (w:/Programs/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode not found.
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.
-sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
- (w:/Programs/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count321
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
 )
 \@linkdim=\dimen277
 \Hy@linkcounter=\count322
 \Hy@pagecounter=\count323
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def
-File: pd1enc.def 2026-04-24 v7.01q Hyperref: PDFDocEncoding definition (HO)
-)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty
+ (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-10-09 v7.01s Hyperref: PDFDocEncoding definition (HO)
+) (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count324
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def
-File: puenc.def 2026-04-24 v7.01q Hyperref: PDF Unicode definition (HO)
+ (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-10-09 v7.01s Hyperref: PDF Unicode definition (HO)
 )
 Package hyperref Info: Option `bookmarks' set `true' on input line 4070.
 Package hyperref Info: Option `bookmarksopen' set `true' on input line 4070.
@@ -449,17 +474,18 @@ Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
 Package hyperref Info: Bookmarks ON on input line 4466.
 \c@Hy@tempcnt=\count325
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/url/url.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4805.
 \XeTeXLinkMargin=\dimen278
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
 ))
@@ -480,32 +506,33 @@ Package hyperref Message: Stopped early.
 
 )
 Package hyperref Info: Driver (autodetected): hxetex.
- (w:/Programs/texlive/2026/texmf-dist/tex/latex/hyperref/hxetex.def
-File: hxetex.def 2026-04-24 v7.01q Hyperref driver for XeTeX
+ (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2026-10-09 v7.01s Hyperref driver for XeTeX
 \pdfm@box=\box68
 \c@Hy@AnnotLevel=\count328
 \HyField@AnnotCount=\count329
 \Fld@listcount=\count330
 \c@bookmark@seq@number=\count331
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.st
-y
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.st
-y
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaserequires.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasecompatibility.s
-ty) (w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasefont.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaserequir
+es.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecompat
+ibility.sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasefont.s
+ty (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks29
 \symAMSa=\mathgroup4
@@ -513,27 +540,51 @@ Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-)))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetranslator.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator.sty
+))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\sansmath
+accent.sty
+Package: sansmathaccent 2020/01/31
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
+y
+Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
+ok.sty
+Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hook
+s)
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
+)))))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetransl
+ator.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator.s
+ty
 Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasemisc.sty)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetwoscreens.sty)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseoverlay.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemisc.s
+ty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetwoscr
+eens.sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoverla
+y.sty
 \beamer@argscount=\count332
 \beamer@lastskipcover=\skip52
 \beamer@trivlistdepth=\count333
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetitle.sty)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasesection.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetitle.
+sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasesectio
+n.sty
 \c@lecture=\count334
 \c@part=\count335
 \c@section=\count336
 \c@subsection=\count337
 \c@subsubsection=\count338
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseframe.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframe.
+sty
 \beamer@framebox=\box69
 \beamer@frametitlebox=\box70
 \beamer@zoombox=\box71
@@ -549,30 +600,39 @@ Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
 \framewidth=\dimen282
 \c@framenumber=\count342
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseverbatim.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseverbat
+im.sty
 \beamer@verbatimfileout=\write4
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseframesize.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframes
+ize.sty
 \beamer@splitbox=\box72
 \beamer@autobreakcount=\count343
 \beamer@autobreaklastheight=\dimen283
 \beamer@frametitletoks=\toks31
 \beamer@framesubtitletoks=\toks32
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseframecomponents
-.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframec
+omponents.sty
 \beamer@colheight=\skip57
 \beamer@footins=\box73
-) (w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasecolor.sty) (w
-:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasenotes.sty
+)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecolor.
+sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenotes.
+sty
 \beamer@frameboxcopy=\box74
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetoc.sty)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetemplates.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetoc.st
+y)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetempla
+tes.sty
 \beamer@sbttoks=\toks33
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseauxtemplates.st
-y (w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseboxes.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseauxtem
+plates.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseboxes.
+sty
 \bmb@box=\box75
 \bmb@colorbox=\box76
 \bmb@boxwidth=\dimen284
@@ -585,8 +645,9 @@ y (w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaseboxes.sty
 )
 \beamer@blockheadheight=\dimen291
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbaselocalstructure.
-sty (w:/Programs/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaselocals
+tructure.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/tools\enumerate.sty
 Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \@enLab=\toks34
 )
@@ -596,30 +657,32 @@ Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \abovecaptionskip=\skip59
 \belowcaptionskip=\skip60
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasenavigation.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasenavigationsymbo
-ls.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tion.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+tionsymbols.tex)
 \beamer@section@min@dim=\dimen292
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasetheorems.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetheore
+ms.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2026/05/19 v2.18d AMS math features
 \@mathmargin=\skip61
 
 For additional information on amsmath, use the `?' option.
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks35
 \ex@=\dimen293
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen294
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count346
@@ -670,7 +733,7 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2965.
 LaTeX Info: Redefining \] on input line 2966.
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amscls/amsthm.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
 Package: amsthm 2020/05/29 v2.20.6
 \thm@style=\toks40
 \thm@bodyfont=\toks41
@@ -684,54 +747,47 @@ Package: amsthm 2020/05/29 v2.20.6
 )
 \c@theorem=\count358
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerbasethemes.sty))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerthemedefault.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerfontthemedefault.st
-y)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamercolorthemedefault.s
-ty)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerinnerthemedefault.s
-ty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasethemes
+.sty))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemedefau
+lt.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemed
+efault.sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+default.sty)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+default.sty
 \beamer@dima=\dimen302
 \beamer@dimb=\dimen303
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/beamer/beamerouterthemedefault.s
-ty))) (w:/Programs/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
-Package: expl3 2026-05-26 L3 programming layer (loader) 
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+default.sty)))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+Package: fontspec 2026/08/11 v2.9h Font selection for XeLaTeX and LuaLaTeX
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def
-File: l3backend-xetex.def 2026-02-18 L3 backend support: XeTeX
-\g__graphics_track_int=\count359
-\g__pdfannot_backend_int=\count360
-\g__pdfannot_backend_link_int=\count361
-))
-Package: xparse 2025-10-09 L3 Experimental document command parser
-)
-Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
-Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex
+.sty
+Package: fontspec-xetex 2026/08/11 v2.9h Font selection for XeLaTeX and LuaLaTe
 X
-\l__fontspec_script_int=\count362
-\l__fontspec_language_int=\count363
-\l__fontspec_strnum_int=\count364
-\l__fontspec_tmp_int=\count365
-\l__fontspec_tmpa_int=\count366
-\l__fontspec_tmpb_int=\count367
-\l__fontspec_tmpc_int=\count368
-\l__fontspec_em_int=\count369
-\l__fontspec_emdef_int=\count370
-\l__fontspec_strong_int=\count371
-\l__fontspec_strongdef_int=\count372
+\l__fontspec_script_int=\count359
+\l__fontspec_language_int=\count360
+\l__fontspec_strnum_int=\count361
+\l__fontspec_tmp_int=\count362
+\l__fontspec_tmpa_int=\count363
+\l__fontspec_tmpb_int=\count364
+\l__fontspec_tmpc_int=\count365
+\l__fontspec_em_int=\count366
+\l__fontspec_emdef_int=\count367
+\l__fontspec_strong_int=\count368
+\l__fontspec_strongdef_int=\count369
 \l__fontspec_tmpa_dim=\dimen304
 \l__fontspec_tmpb_dim=\dimen305
 \l__fontspec_tmpc_dim=\dimen306
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+ (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg))
+)
 
 Package fontspec Info: 
 (fontspec)             Font family 'CMUSerif(0)' created for font 'CMU Serif'
@@ -794,33 +850,42 @@ Space].
 (fontspec)             <->"Consolas/BI/OT:script=latn;language=dflt;"
 
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/polyglossia.sty
-Package: polyglossia 2026/04/18 v2.10 Modern multilingual typesetting with XeLa
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\polyglossia
+.sty
+Package: polyglossia 2026/09/11 v2.13 Modern multilingual typesetting with XeLa
 TeX and LuaLaTeX
-\l_xpg_alias_keyvals_int=\count373
+\l_xpg_alias_keyvals_int=\count370
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/gloss-latex.ldf
-File: gloss-latex.ldf polyglossia: module for default language
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-latex
+.ldf
+File: gloss-latex.ldf 2026/09/11 v2.13 polyglossia: module for default language
+
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/gloss-russian.ldf
-File: gloss-russian.ldf polyglossia: module for Russian
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-russi
+an.ldf
+File: gloss-russian.ldf 2026/09/11 v2.13 polyglossia: module for Russian
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/xpg-cyrillicnumbers.
-sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\xpg-cyrilli
+cnumbers.sty
 Package: xpg-cyrillicnumbers 2019/11/15 v0.2 Formatting of Cyrillic alphabetic 
 numbers
-) (w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/babelsh.def
+)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/babel\cyrl2uni.def
+File: cyrl2uni.def 2026/05/03 v0.3 Map to Unicode from Cyrillic LICR
+)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\babelsh.def
 File: babelsh.def 2022/06/21 Babel common definitions for shorthands
  Taken verbatim from babel files (2022/06/06 v3.76)
 )
-Package babel Info: Making " an active character on input line 120.
+Package babel Info: Making " an active character on input line 118.
 )
 
 Package polyglossia Info: Default language is russian
 
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/polyglossia/gloss-english.ldf
-File: gloss-english.ldf polyglossia: module for English
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-engli
+sh.ldf
+File: gloss-english.ldf 2026/09/11 v2.13 polyglossia: module for English
 )
 
 Package fontspec Info: 
@@ -878,26 +943,25 @@ Package fontspec Info:
 (fontspec)             <->"Consolas/BI/OT:script=latn;language=dflt;"
 
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/mathtools/mathtools.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mathtools.sty
 Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
-
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
-\calc@Acount=\count374
-\calc@Bcount=\count375
+\calc@Acount=\count371
+\calc@Bcount=\count372
 \calc@Adimen=\dimen307
 \calc@Bdimen=\dimen308
 \calc@Askip=\skip67
 \calc@Bskip=\skip68
 LaTeX Info: Redefining \setlength on input line 86.
 LaTeX Info: Redefining \addtolength on input line 87.
-\calc@Ccount=\count376
+\calc@Ccount=\count373
 \calc@Cskip=\skip69
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/mathtools/mhsetup.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mhsetup.sty
 Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 )
-\g_MT_multlinerow_int=\count377
+\g_MT_multlinerow_int=\count374
 \l_MT_multwidth_dim=\dimen309
 \origjot=\skip70
 \l_MT_shortvdotswithinadjustabove_dim=\dimen310
@@ -908,8 +972,7 @@ Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
 \l_MT_below_shortintertext_sep=\dimen315
 \xmathstrut@box=\box79
 \xmathstrut@dim=\dimen316
-)
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty
+) (C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen317
 \lightrulewidth=\dimen318
@@ -921,53 +984,56 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \cmidrulesep=\dimen324
 \cmidrulekern=\dimen325
 \defaultaddspace=\dimen326
-\@cmidla=\count378
-\@cmidlb=\count379
+\@cmidla=\count375
+\@cmidlb=\count376
 \@aboverulesep=\dimen327
 \@belowrulesep=\dimen328
-\@thisruleclass=\count380
-\@lastruleclass=\count381
+\@thisruleclass=\count377
+\@lastruleclass=\count378
 \@thisrulewidth=\dimen329
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
-Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.co
-de.tex
-File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
 \pgfnodeparttextbox=\box80
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code
-.tex
-File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
-n-0-65.sty
-Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
 \pgf@nodesepstart=\dimen330
 \pgf@nodesepend=\dimen331
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
-n-1-18.sty
-Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
-Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
 \pgffor@iter=\dimen332
 \pgffor@skip=\dimen333
 \pgffor@stack=\toks46
 \pgffor@toks=\toks47
 ))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.co
-de.tex
-Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotha
-ndlers.code.tex
-File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count382
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@plot@mark@count=\count379
 \pgfplotmarksize=\dimen334
 )
 \tikz@lastx=\dimen335
@@ -982,132 +1048,135 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \tikz@figbox@bg=\box82
 \tikz@tempbox=\box83
 \tikz@tempbox@bg=\box84
-\tikztreelevel=\count383
-\tikznumberofchildren=\count384
-\tikznumberofcurrentchild=\count385
-\tikz@fig@count=\count386
+\tikztreelevel=\count380
+\tikznumberofchildren=\count381
+\tikznumberofcurrentchild=\count382
+\tikz@fig@count=\count383
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.co
-de.tex
-File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count387
-\pgfmatrixcurrentcolumn=\count388
-\pgf@matrix@numberofcolumns=\count389
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfmatrixcurrentrow=\count384
+\pgfmatrixcurrentcolumn=\count385
+\pgf@matrix@numberofcolumns=\count386
 )
-\tikz@expandcount=\count390
+\tikz@expandcount=\count387
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
-es/tikzlibrarytopaths.code.tex
-File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgfplots/pgfplots.sty
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex
-)
-Package: pgfplots 2025/08/14 v1.18.2 Data Visualization (1.18.2)
- (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.rev
+ision.tex)
+Package: pgfplots 2026/08/26 v1.18.3 Data Visualization (1.18.3)
+
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.cod
+e.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore
+.code.tex
 \t@pgfplots@toka=\toks48
 \t@pgfplots@tokb=\toks49
 \t@pgfplots@tokc=\toks50
 \pgfplots@tmpa=\dimen343
-\c@pgfplots@coordindex=\count391
-\c@pgfplots@scanlineindex=\count392
+\c@pgfplots@coordindex=\count388
+\c@pgfplots@scanlineindex=\count389
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneri
-c.code.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.
-code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplo
-tsoldpgfsupp_loader.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.co
-de.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplo
-tsoldpgfsupp_pgfutil-common-lists.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.cod
-e.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
-sliststructure.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
-sliststructureext.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
-sarray.code.tex
-\c@pgfplotsarray@tmp=\count393
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplots
+sysgeneric.code.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplot
+slibrary.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
+ib\pgfplotsoldpgfsupp_loader.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryfpu.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
+ib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+sutil.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+e\pgfplotsliststructure.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+e\pgfplotsliststructureext.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+e\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count390
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
-smatrix.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstabl
-eshared.code.tex
-\c@pgfplotstable@counta=\count394
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+e\pgfplotsmatrix.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgf
+plotstableshared.code.tex
+\c@pgfplotstable@counta=\count391
 \t@pgfplotstable@a=\toks51
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
-sdeque.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.c
-ode.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.d
-ata.code.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.ver
-b.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplo
-ts.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count395
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+e\pgfplotsdeque.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+sbinary.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+sbinary.data.code.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+sutil.verb.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibr
+arypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count392
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplot
-s.surfshading.pgfsys-xetex.def
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplot
-s.surfshading.pgfsys-dvipdfmx.def
-\c@pgfplotslibrarysurf@streamlen=\count396
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibra
+rypgfplots.surfshading.pgfsys-xetex.def
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibra
+rypgfplots.surfshading.pgfsys-dvipdfmx.def
+\c@pgfplotslibrarysurf@streamlen=\count393
 ))))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap
-.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.co
-de.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.
-code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.
-code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandl
-er.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage
-.code.tex)))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code
-.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessi
-ng.code.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.co
-de.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code
-.tex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.te
-x)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.t
-ex)
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
-es/tikzlibrarydecorations.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduledecoratio
-ns.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+scolormap.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+scolor.code.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstac
+kedplots.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplot
+handlers.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
+plothandler.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
+plotimage.code.tex)))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.sca
+ling.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoor
+dprocessing.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.err
+orbars.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.mar
+kers.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotstick
+s.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.pat
+hs.code.tex)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarydecorations.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+decorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen344
 \pgfdecoratedremainingdistance=\dimen345
 \pgfdecoratedinputsegmentcompleteddistance=\dimen346
 \pgfdecoratedinputsegmentremainingdistance=\dimen347
 \pgf@decorate@distancetomove=\dimen348
-\pgf@decorate@repeatstate=\count397
+\pgf@decorate@repeatstate=\count394
 \pgfdecorationsegmentamplitude=\dimen349
 \pgfdecorationsegmentlength=\dimen350
 )
 \tikz@lib@dec@box=\box85
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
-es/tikzlibrarydecorations.pathmorphing.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/decorations/pgfl
-ibrarydecorations.pathmorphing.code.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
-es/tikzlibrarydecorations.pathreplacing.code.tex
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/decorations/pgfl
-ibrarydecorations.pathreplacing.code.tex))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfpl
-ots.contourlua.code.tex)
-\pgfplots@numplots=\count398
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarydecorations.pathmorphing.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+ions\pgflibrarydecorations.pathmorphing.code.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarydecorations.pathreplacing.code.tex
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+ions\pgflibrarydecorations.pathreplacing.code.tex))
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlib
+rarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count395
 \pgfplots@xmin@reg=\dimen351
 \pgfplots@xmax@reg=\dimen352
 \pgfplots@ymin@reg=\dimen353
@@ -1115,18 +1184,21 @@ ots.contourlua.code.tex)
 \pgfplots@zmin@reg=\dimen355
 \pgfplots@zmax@reg=\dimen356
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
-es/tikzlibraryplotmarks.code.tex
-File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
 
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotma
-rks.code.tex
-File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2026-08-01 v3.1.12 (3.1.12)
 )))
-(w:/Programs/texlive/2026/texmf-dist/tex/generic/babel/cyrl2uni.def
-File: cyrl2uni.def 2026/05/03 v0.3 Map to Unicode from Cyrillic LICR
-)
-No file prez.aux.
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-xete
+x.def
+File: l3backend-xetex.def 2026-09-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count396
+\g__pdfannot_backend_int=\count397
+\g__pdfannot_backend_link_int=\count398
+) (prez.aux)
 \openout1 = `prez.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 158.
@@ -1149,6 +1221,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 158.
 LaTeX Font Info:    ... okay on input line 158.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 158.
 LaTeX Font Info:    ... okay on input line 158.
+
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -1184,11 +1257,9 @@ LaTeX Font Info:    ... okay on input line 158.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 Package hyperref Info: Link coloring OFF on input line 158.
+(prez.out) (prez.out)
 \@outlinefile=\write5
 \openout5 = `prez.out'.
-
-
-Package hyperref Warning: Rerun to get /PageLabels entry.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 158.
@@ -1245,28 +1316,28 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  TU/Consolas(0)/m/n --> TU/Consolas(0)/b/n on input line
  158.
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-basic-dict
-ionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+asic-dictionary-English.dict
 Dictionary: translator-basic-dictionary, Language: English 
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-bibliograp
-hy-dictionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+ibliography-dictionary-English.dict
 Dictionary: translator-bibliography-dictionary, Language: English 
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-environmen
-t-dictionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-e
+nvironment-dictionary-English.dict
 Dictionary: translator-environment-dictionary, Language: English 
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-months-dic
-tionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-m
+onths-dictionary-English.dict
 Dictionary: translator-months-dictionary, Language: English 
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-numbers-di
-ctionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-n
+umbers-dictionary-English.dict
 Dictionary: translator-numbers-dictionary, Language: English 
 )
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/translator/translator-theorem-di
-ctionary-English.dict
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-t
+heorem-dictionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 )
 
@@ -1341,19 +1412,19 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 Package pgfplots notification 'compat/show suggested version=true': document ha
 s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-(./prez.nav) [1
+(prez.nav) [1
 
 ]
 LaTeX Font Info:    Trying to load font information for U+msa on input line 176
 .
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
 LaTeX Font Info:    Trying to load font information for U+msb on input line 176
 .
 
-(w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+(C:\Users\666hp\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 Overfull \hbox (56.90549pt too wide) in paragraph at lines 176--176
@@ -1379,3 +1450,357 @@ Overfull \hbox (56.90549pt too wide) in paragraph at lines 191--191
 
 [3
 
+]
+File: pics/motor.jpeg Graphic file (type bmp)
+<pics/motor.jpeg>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 217--217
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 217--217
+[][][][]  
+ []
+
+[4
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 236--236
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 236--236
+[][][][]  
+ []
+
+[5
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 253--253
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 253--253
+[][][][]  
+ []
+
+[6
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 272--272
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 272--272
+[][][][]  
+ []
+
+
+Overfull \vbox (2.2484pt too high) detected at line 272
+ []
+
+[7
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 293--293
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 293--293
+[][][][]  
+ []
+
+[8
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 325--325
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 325--325
+[][][][]  
+ []
+
+[9
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 339--339
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 339--339
+[][][][]  
+ []
+
+[10
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 353--353
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 353--353
+[][][][]  
+ []
+
+[11
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 380--380
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 380--380
+[][][][]  
+ []
+
+
+Overfull \vbox (4.91754pt too high) detected at line 380
+ []
+
+[12
+
+]
+File: pics/new_noises.png Graphic file (type bmp)
+<pics/new_noises.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 407--407
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 407--407
+[][][][]  
+ []
+
+[13
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 427--427
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 427--427
+[][][][]  
+ []
+
+[14
+
+]
+File: ../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contaminatio
+n.png Graphic file (type bmp)
+<../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contamination.png
+>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 441--441
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 441--441
+[][][][]  
+ []
+
+[15
+
+]
+File: ../results/synthetic/plots_synthetic/rate_RMSE_mean_impulsive.png Graphic
+ file (type bmp)
+<../results/synthetic/plots_synthetic/rate_RMSE_mean_impulsive.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 451--451
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 451--451
+[][][][]  
+ []
+
+[16
+
+]
+File: ../results/synthetic/plots_synthetic/rate_RMSE_mean_student_t.png Graphic
+ file (type bmp)
+<../results/synthetic/plots_synthetic/rate_RMSE_mean_student_t.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 462--462
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 462--462
+[][][][]  
+ []
+
+[17
+
+]
+File: ../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png Graphic
+ file (type bmp)
+<../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 473--473
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 473--473
+[][][][]  
+ []
+
+[18
+
+]
+File: ../results/plots_sensitivity/rate_RMSE_impulsive.png Graphic file (type b
+mp)
+<../results/plots_sensitivity/rate_RMSE_impulsive.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 483--483
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 483--483
+[][][][]  
+ []
+
+[19
+
+]
+File: ../results/plots_sensitivity/rate_RMSE_student_t.png Graphic file (type b
+mp)
+<../results/plots_sensitivity/rate_RMSE_student_t.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 494--494
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 494--494
+[][][][]  
+ []
+
+[20
+
+]
+File: ../results/plots/RMSE_gaussian_contamination.png Graphic file (type bmp)
+<../results/plots/RMSE_gaussian_contamination.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 505--505
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 505--505
+[][][][]  
+ []
+
+[21
+
+]
+File: ../results/plots/RMSE_impulsive.png Graphic file (type bmp)
+<../results/plots/RMSE_impulsive.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 515--515
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 515--515
+[][][][]  
+ []
+
+[22
+
+]
+File: ../results/plots/RMSE_student_t.png Graphic file (type bmp)
+<../results/plots/RMSE_student_t.png>
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 525--525
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 525--525
+[][][][]  
+ []
+
+[23
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 551--551
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 551--551
+[][][][]  
+ []
+
+[24
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 564--564
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 564--564
+[][][][]  
+ []
+
+[25
+
+]
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 578--578
+[][][][]  
+ []
+
+
+Overfull \hbox (56.90549pt too wide) in paragraph at lines 578--578
+[][][][]  
+ []
+
+[26
+
+] [27
+
+]
+\tf@nav=\write6
+\openout6 = `prez.nav'.
+
+\tf@toc=\write7
+\openout7 = `prez.toc'.
+
+\tf@snm=\write8
+\openout8 = `prez.snm'.
+
+ (prez.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+ ***********
+Package rerunfilecheck Info: File `prez.out' has not changed.
+(rerunfilecheck)             Checksum: 63E656F546D8AB20D6197F4D1CABDFE5;1581.
+ ) 
+Here is how much of TeX's memory you used:
+ 39587 strings out of 402511
+ 966756 string characters out of 5435977
+ 1620034 words of memory out of 5000000
+ 68060 multiletter control sequences out of 15000+600000
+ 638910 words of font info for 157 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 128i,17n,123p,727b,2199s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on prez.pdf (27 pages).

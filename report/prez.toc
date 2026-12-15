@@ -1,0 +1,8 @@
+\xpg@aux {}{russian}
+\beamer@sectionintoc {1}{Введение}{2}{0}{1}
+\beamer@sectionintoc {2}{Данные и тепловая модель}{4}{0}{2}
+\beamer@sectionintoc {3}{Алгоритмы фильтрации}{7}{0}{3}
+\beamer@sectionintoc {4}{Оценивание параметров и настройка шумов}{12}{0}{4}
+\beamer@sectionintoc {5}{Методика эксперимента}{13}{0}{5}
+\beamer@sectionintoc {6}{Результаты экспериментов}{15}{0}{6}
+\beamer@sectionintoc {7}{Ограничения и заключение}{25}{0}{7}

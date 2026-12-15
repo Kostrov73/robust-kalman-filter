@@ -135,7 +135,6 @@ def plot_summary_vs_rate(
                     )
 
             ax.set(
-                title=f"{metric} vs доля выбросов ({noise_type})",
                 xlabel="Доля выбросов, %",
                 ylabel=metric,
             )
@@ -211,7 +210,6 @@ def plot_sensitivity_to_sigma(
 
         ax.set_xscale("log")
         ax.set(
-            title=f"Влияние параметра σ на {rmse_col} ({noise_type})",
             xlabel="Ширина ядра σ (логарифмическая шкала)",
             ylabel=rmse_col,
         )

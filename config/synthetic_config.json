@@ -32,6 +32,6 @@
       "gaussian_contamination",
       "student_t"
     ],
-    "outlier_rates": [0.0, 0.01, 0.05, 0.10, 0.20]
+    "outlier_rates": [0.0, 0.01, 0.03, 0.05, 0.10, 0.20]
   }
 }

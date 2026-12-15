@@ -20,7 +20,19 @@
 \usepackage{setspace}
 \usepackage{enumitem}
 \usepackage{hyperref}
-\usepackage[justification=raggedright, singlelinecheck=false]{caption}
+\usepackage{caption}
+
+% Подписи к рисункам — по центру
+\captionsetup[figure]{
+    justification=centering,
+    singlelinecheck=false
+}
+
+% Подписи к таблицам — слева
+\captionsetup[table]{
+    justification=raggedright,
+    singlelinecheck=false
+}
 
 \usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
@@ -83,7 +95,7 @@
     
         \vspace{0.5cm}
 
-В качестве оцениваемой величины выбирается температура обмотки статора, обозначенная далее $T_k$ (предполагаемое имя столбца в исходном CSV --- \texttt{stator\_winding}). Температура охлаждающей жидкости обозначается $T_{\text{coolant}, k}$ (предполагаемое имя --- \texttt{coolant}). Электрические токи по осям $d$ и $q$ обозначаются $i_{d,k}$ и $i_{q,k}$.
+В качестве оцениваемой величины выбирается температура обмотки статора, обозначенная далее $T_k$ (имя столбца в исходном CSV --- \texttt{stator\_winding}). Температура охлаждающей жидкости обозначается $T_{\text{coolant}, k}$ (имя столбца --- \texttt{coolant}). Электрические токи по осям $d$ и $q$ обозначаются $i_{d,k}$ и $i_{q,k}$.
 
 Для построения компактной модели вводится прокси-переменная электрической нагрузки:
 \begin{equation}
@@ -159,7 +171,7 @@ aT_k
 - \(b\) — коэффициент влияния температуры охлаждающей жидкости;
 - \(c\) — коэффициент влияния показателя электрической нагрузки;
 - \(d\) — свободный член модели;
-- \(w_k\) — процессный шум, учитывающий неопределённость модели и неучтённые факторы тепловой динамики.
+- \(w_k\) — процессный шум, учитывающий неопределённость модели.
 
 В отличие от физической модели, коэффициенты \(a\), \(b\), \(c\) и \(d\) не задаются через тепловое сопротивление и тепловую ёмкость. Они определяются методом наименьших квадратов по обучающей выборке.
 
@@ -307,7 +319,8 @@ y_k=Hx_k+v_k,
 
 \subsection{Критерий максимальной коррентропии}
 
-Для повышения устойчивости к аномальным измерениям вместо квадратичного критерия используется критерий максимальной коррентропии (Maximum Correntropy Criterion, MCC).
+Для повышения устойчивости к аномальным измерениям вместо квадратичного критерия используется критерий максимальной коррентропии (Maximum Correntropy Criterion, MCC)
+\cite{Chubich2017}.
 
 Коррентропия двух случайных величин определяется через математическое ожидание функции ядра от их разности. В рассматриваемой задаче для оценки ошибки используется гауссово ядро:
 \begin{equation}
@@ -445,7 +458,7 @@ y_k=Hx_k+v_k,
 
 Слишком малое значение $\sigma$ может привести к чрезмерному подавлению не только выбросов, но и полезных измерений. Это способно ухудшить отслеживание реальных изменений температуры и замедлить сходимость фильтра.
 
-Для выбора параметра $\sigma$ предлагается использовать валидационную выборку. В качестве начального диапазона исследования можно рассмотреть:
+Для выбора параметра $\sigma$ предлагается использовать валидационную выборку. В качестве диапазона исследования можно рассмотреть:
 \[
   \sigma\in\{1.0,\;2.0,\;3.0,\;5.0,\;7.0,\;10.0,\;15.0,\;20.0\}.
 \]
@@ -489,7 +502,7 @@ KF и CorrKF должны получать:
 
 Параметр $\sigma$ коррентропийного фильтра подбирается на валидационной выборке. Итоговые показатели рассчитываются на тестовых профилях, не использовавшихся для идентификации и настройки.
 
-\section{Оценивание параметров и настройка шумов}
+\section{Инициализация параметров и настройка шумов}
 
 В обоих алгоритмах используется одинаковая начальная оценка состояния:
 \[
@@ -535,7 +548,7 @@ Q_{\mathrm{floor}}
 }
 \]
 
-где \(Q_{\mathrm{floor}}=10^{-6}\).
+где \(Q_{\mathrm{floor}}=10^{-6}\). Минимальное ограничение на \(Q\) нужно, чтобы оценка неопределённости модели не стала нулевой или слишком маленькой. Иначе фильтр Калмана может чрезмерно доверять своей математической модели и недостаточно учитывать измерения.
 
 
 Основные параметры экспериментальной процедуры приведены
@@ -593,6 +606,7 @@ $123$ &
 \hline
 \end{tabular}
 
+\vspace{0.5cm}
 \caption{Параметры генерации шума и настройки фильтров}
 \label{tab:experiment_parameters}
 \end{table}
@@ -628,21 +642,21 @@ $123$ &
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contamination.png}
-    \caption{RMSE при гауссовском загрязнении для разных \(\sigma\)}
+    \caption{RMSE при гауссовском загрязнении для разных \(\sigma\) на синтетических данных}
     \label{fig:synth_result1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_impulsive.png}
-    \caption{RMSE при импульсном шуме для разных \(\sigma\)}
+    \caption{RMSE при импульсном шуме для разных \(\sigma\) на синтетических данных}
     \label{fig:synth_result2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_student_t.png}
-    \caption{RMSE при шуме Стьюдента для разных \(\sigma\)}
+    \caption{RMSE при шуме Стьюдента для разных \(\sigma\) на синтетических данных}
     \label{fig:synth_result3}
 \end{figure}
 
@@ -655,21 +669,21 @@ $123$ &
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png}
-    \caption{RMSE при гауссовском загрязнении для разных \(\sigma\)}
+    \caption{RMSE при гауссовском загрязнении для разных \(\sigma\) на данных PMSM}
     \label{fig:sens_result1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots_sensitivity/rate_RMSE_impulsive.png}
-    \caption{RMSE при импульсном шуме для разных \(\sigma\)}
+    \caption{RMSE при импульсном шуме для разных \(\sigma\) на данных PMSM}
     \label{fig:sens_result2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots_sensitivity/rate_RMSE_student_t.png}
-    \caption{RMSE при шуме Стьюдента для разных \(\sigma\)}
+    \caption{RMSE при шуме Стьюдента для разных \(\sigma\) на данных PMSM}
     \label{fig:sens_result3}
 \end{figure}
 
@@ -682,21 +696,21 @@ $123$ &
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots/RMSE_gaussian_contamination.png}
-    \caption{RMSE при гауссовском загрязнении при \(\sigma = 7\)}
+    \caption{RMSE при гауссовском загрязнении при \(\sigma = 7\) на данных PMSM}
     \label{fig:result1}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots/RMSE_impulsive.png}
-    \caption{RMSE при импульсном шуме при \(\sigma = 7\)}
+    \caption{RMSE при импульсном шуме при \(\sigma = 7\) на данных PMSM}
     \label{fig:result2}
 \end{figure}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.7\textwidth]{../results/plots/RMSE_student_t.png}
-    \caption{RMSE при шуме Стьюдента при \(\sigma = 7\)}
+    \caption{RMSE при шуме Стьюдента при \(\sigma = 7\) на данных PMSM}
     \label{fig:result3}
 \end{figure}
 
@@ -762,19 +776,13 @@ $123$ &
 
 \begin{thebibliography}{9}
 
-\bibitem{kalman1960}
-R. E. Kalman.
-\newblock A New Approach to Linear Filtering and Prediction Problems.
-\newblock \emph{Journal of Basic Engineering}, 82(1):35--45, 1960.
-\newblock DOI: \url{https://doi.org/10.1115/1.3662552}.
+\bibitem{Chubich2017}
+В. М. Чубич, А. Э. Прокофьева.
+\newblock Сравнительный анализ некоторых робастных фильтров для нестационарных линейных дискретных систем.
+\newblock \emph{Вестник Иркутского государственного технического университета}, 21(12), 2017.
+\newblock \url{https://journals.istu.edu/vestnik_irgtu/journals/2017/12/articles/11}.
 
-\bibitem{liu2007}
-W. Liu, P. P. Pokharel, and J. C. Príncipe.
-\newblock Correntropy: Properties and Applications in Non-Gaussian Signal Processing.
-\newblock \emph{IEEE Transactions on Signal Processing}, 55(11):5286--5298, 2007.
-\newblock DOI: \url{https://doi.org/10.1109/TSP.2007.896065}.
-
-\bibitem{dataset}
+\bibitem{Dataset}
 W. Kirgsn.
 \newblock Electric Motor Temperature dataset.
 \newblock Kaggle.

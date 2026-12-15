@@ -15,6 +15,7 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Непрерывная тепловая модель}{3}{subsection.3.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Дискретная идентифицированная модель}{3}{subsection.3.2}\protected@file@percent }
 \newlabel{eq:state}{{3}{4}{Дискретная идентифицированная модель}{equation.3}{}}
+\citation{Chubich2017}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Модель измерения}{5}{subsection.3.3}\protected@file@percent }
 \newlabel{eq:measurement}{{4}{5}{Модель измерения}{equation.4}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {4}Классический фильтр Калмана}{5}{section.4}\protected@file@percent }
@@ -40,7 +41,7 @@
 \@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces \xpg@aux {}{russian}\ignorespaces Типы искажений и шума в измерениях}}{8}{figure.caption.3}\protected@file@percent }
 \newlabel{fig:noises}{{3}{8}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Типы искажений и шума в измерениях}{figure.caption.3}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Сравниваемые условия}{8}{subsection.6.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {7}Оценивание параметров и настройка шумов}{9}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Инициализация параметров и настройка шумов}{9}{section.7}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Процессная дисперсия \(Q\)}{9}{subsection.7.1}\protected@file@percent }
 \@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces \xpg@aux {}{russian}\ignorespaces Параметры генерации шума и настройки фильтров}}{10}{table.caption.4}\protected@file@percent }
 \newlabel{tab:experiment_parameters}{{1}{10}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Параметры генерации шума и настройки фильтров}{table.caption.4}{}}
@@ -48,31 +49,30 @@
 \@writefile{toc}{\contentsline {section}{\numberline {9}Ожидаемые результаты и проверяемая гипотеза}{10}{section.9}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {10}Результаты экспериментов}{11}{section.10}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {10.1}Результаты эксперимента на синтетических данных}{11}{subsection.10.1}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \)}}{11}{figure.caption.5}\protected@file@percent }
-\newlabel{fig:synth_result1}{{4}{11}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \)}{figure.caption.5}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \)}}{11}{figure.caption.6}\protected@file@percent }
-\newlabel{fig:synth_result2}{{5}{11}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \)}{figure.caption.6}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \)}}{12}{figure.caption.7}\protected@file@percent }
-\newlabel{fig:synth_result3}{{6}{12}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \)}{figure.caption.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \) на синтетических данных}}{11}{figure.caption.5}\protected@file@percent }
+\newlabel{fig:synth_result1}{{4}{11}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \) на синтетических данных}{figure.caption.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \) на синтетических данных}}{11}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:synth_result2}{{5}{11}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \) на синтетических данных}{figure.caption.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \) на синтетических данных}}{12}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:synth_result3}{{6}{12}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \) на синтетических данных}{figure.caption.7}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {10.2}Результаты эксперимента на данных PMSM}{12}{subsection.10.2}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \)}}{12}{figure.caption.8}\protected@file@percent }
-\newlabel{fig:sens_result1}{{7}{12}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \)}{figure.caption.8}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \)}}{13}{figure.caption.9}\protected@file@percent }
-\newlabel{fig:sens_result2}{{8}{13}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \)}{figure.caption.9}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \)}}{13}{figure.caption.10}\protected@file@percent }
-\newlabel{fig:sens_result3}{{9}{13}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \)}{figure.caption.10}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении при \(\sigma = 7\)}}{14}{figure.caption.11}\protected@file@percent }
-\newlabel{fig:result1}{{10}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении при \(\sigma = 7\)}{figure.caption.11}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме при \(\sigma = 7\)}}{14}{figure.caption.12}\protected@file@percent }
-\newlabel{fig:result2}{{11}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме при \(\sigma = 7\)}{figure.caption.12}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента при \(\sigma = 7\)}}{14}{figure.caption.13}\protected@file@percent }
-\newlabel{fig:result3}{{12}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента при \(\sigma = 7\)}{figure.caption.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \) на данных PMSM}}{12}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:sens_result1}{{7}{12}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении для разных \(\sigma \) на данных PMSM}{figure.caption.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \) на данных PMSM}}{13}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:sens_result2}{{8}{13}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме для разных \(\sigma \) на данных PMSM}{figure.caption.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \) на данных PMSM}}{13}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:sens_result3}{{9}{13}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента для разных \(\sigma \) на данных PMSM}{figure.caption.10}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при гауссовском загрязнении при \(\sigma = 7\) на данных PMSM}}{14}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:result1}{{10}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при гауссовском загрязнении при \(\sigma = 7\) на данных PMSM}{figure.caption.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при импульсном шуме при \(\sigma = 7\) на данных PMSM}}{14}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:result2}{{11}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при импульсном шуме при \(\sigma = 7\) на данных PMSM}{figure.caption.12}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces \xpg@aux {}{russian}\ignorespaces RMSE при шуме Стьюдента при \(\sigma = 7\) на данных PMSM}}{14}{figure.caption.13}\protected@file@percent }
+\newlabel{fig:result3}{{12}{14}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces RMSE при шуме Стьюдента при \(\sigma = 7\) на данных PMSM}{figure.caption.13}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {10.3}Сравнение временных характеристик}{15}{subsection.10.3}\protected@file@percent }
 \@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces \xpg@aux {}{russian}\ignorespaces Средние значения \texttt  {RMSE} и времени выполнения для \texttt  {KF} и \texttt  {CorrKF} по всем долям загрязнений в зависимости от типа загрязнения}}{15}{table.caption.14}\protected@file@percent }
 \newlabel{tab:avg_methods_time_rmse_by_type}{{2}{15}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Средние значения \texttt {RMSE} и времени выполнения для \texttt {KF} и \texttt {CorrKF} по всем долям загрязнений в зависимости от типа загрязнения}{table.caption.14}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {11}Ограничения исследования}{15}{section.11}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {12}Заключение}{15}{section.12}\protected@file@percent }
-\bibcite{kalman1960}{1}
-\bibcite{liu2007}{2}
-\bibcite{dataset}{3}
+\bibcite{Chubich2017}{1}
+\bibcite{Dataset}{2}
 \gdef \@abspage@last{16}

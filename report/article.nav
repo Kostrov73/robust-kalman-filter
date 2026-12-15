@@ -1,0 +1,65 @@
+\headcommand {\slideentry {0}{0}{1}{1/1}{}{0}}
+\headcommand {\beamer@framepages {1}{1}}
+\headcommand {\beamer@sectionpages {1}{3}}
+\headcommand {\beamer@subsectionpages {1}{3}}
+\headcommand {\sectionentry {1}{Введение}{4}{Введение}{0}}
+\headcommand {\beamer@sectionpages {4}{8}}
+\headcommand {\beamer@subsectionpages {4}{8}}
+\headcommand {\sectionentry {2}{Данные и постановка задачи}{9}{Данные и постановка задачи}{0}}
+\headcommand {\beamer@sectionpages {9}{12}}
+\headcommand {\beamer@subsectionpages {9}{12}}
+\headcommand {\sectionentry {3}{Математическая модель теплового процесса}{13}{Математическая модель теплового процесса}{0}}
+\headcommand {\beamer@subsectionpages {13}{12}}
+\headcommand {\beamer@subsectionentry {0}{3}{1}{13}{Непрерывная тепловая модель}}
+\headcommand {\beamer@subsectionpages {13}{14}}
+\headcommand {\beamer@subsectionentry {0}{3}{2}{15}{Дискретная идентифицированная модель}}
+\headcommand {\beamer@subsectionpages {15}{24}}
+\headcommand {\beamer@subsectionentry {0}{3}{3}{25}{Модель измерения}}
+\headcommand {\beamer@sectionpages {13}{25}}
+\headcommand {\beamer@subsectionpages {25}{25}}
+\headcommand {\sectionentry {4}{Классический фильтр Калмана}{26}{Классический фильтр Калмана}{0}}
+\headcommand {\beamer@sectionpages {26}{27}}
+\headcommand {\beamer@subsectionpages {26}{27}}
+\headcommand {\sectionentry {5}{Коррентропийная коррекция фильтра Калмана (CorrKF)}{28}{Коррентропийная коррекция фильтра Калмана (CorrKF)}{0}}
+\headcommand {\beamer@subsectionpages {28}{27}}
+\headcommand {\beamer@subsectionentry {0}{5}{1}{28}{Критерий максимальной коррентропии}}
+\headcommand {\beamer@subsectionpages {28}{31}}
+\headcommand {\beamer@subsectionentry {0}{5}{2}{32}{Коррекция с эффективной дисперсией измерения}}
+\headcommand {\beamer@subsectionpages {32}{35}}
+\headcommand {\beamer@subsectionentry {0}{5}{3}{36}{Настройка параметра ширины ядра}}
+\headcommand {\beamer@sectionpages {28}{37}}
+\headcommand {\beamer@subsectionpages {36}{37}}
+\headcommand {\sectionentry {6}{Оценивание параметров и настройка шумов}{38}{Оценивание параметров и настройка шумов}{0}}
+\headcommand {\beamer@sectionpages {38}{40}}
+\headcommand {\beamer@subsectionpages {38}{40}}
+\headcommand {\sectionentry {7}{Экспериментальная методика}{41}{Экспериментальная методика}{0}}
+\headcommand {\beamer@subsectionpages {41}{40}}
+\headcommand {\beamer@subsectionentry {0}{7}{1}{41}{Сценарии загрязнения}}
+\headcommand {\beamer@subsectionpages {41}{44}}
+\headcommand {\beamer@subsectionentry {0}{7}{2}{45}{Сравниваемые условия}}
+\headcommand {\beamer@sectionpages {41}{45}}
+\headcommand {\beamer@subsectionpages {45}{45}}
+\headcommand {\sectionentry {8}{Метрики качества}{46}{Метрики качества}{0}}
+\headcommand {\beamer@sectionpages {46}{45}}
+\headcommand {\beamer@subsectionpages {46}{45}}
+\headcommand {\sectionentry {9}{Ожидаемые результаты и проверяемая гипотеза}{46}{Ожидаемые результаты и проверяемая гипотеза}{0}}
+\headcommand {\beamer@sectionpages {46}{47}}
+\headcommand {\beamer@subsectionpages {46}{47}}
+\headcommand {\sectionentry {10}{Результаты экспериментов}{48}{Результаты экспериментов}{0}}
+\headcommand {\beamer@subsectionpages {48}{47}}
+\headcommand {\beamer@subsectionentry {0}{10}{1}{48}{Результаты эксперимента на синтетических данных}}
+\headcommand {\beamer@subsectionpages {48}{51}}
+\headcommand {\beamer@subsectionentry {0}{10}{2}{52}{Результаты эксперимента на данных PMSM}}
+\headcommand {\beamer@subsectionpages {52}{60}}
+\headcommand {\beamer@subsectionentry {0}{10}{3}{61}{Сравнение временных характеристик}}
+\headcommand {\beamer@sectionpages {48}{62}}
+\headcommand {\beamer@subsectionpages {61}{62}}
+\headcommand {\sectionentry {11}{Ограничения исследования}{63}{Ограничения исследования}{0}}
+\headcommand {\beamer@sectionpages {63}{63}}
+\headcommand {\beamer@subsectionpages {63}{63}}
+\headcommand {\sectionentry {12}{Заключение}{64}{Заключение}{0}}
+\headcommand {\beamer@partpages {1}{71}}
+\headcommand {\beamer@subsectionpages {64}{71}}
+\headcommand {\beamer@sectionpages {64}{71}}
+\headcommand {\beamer@documentpages {71}}
+\headcommand {\gdef \inserttotalframenumber {1}}

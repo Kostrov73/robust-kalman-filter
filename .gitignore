@@ -1,1 +1,8 @@
-experiments/data/
+data/
+/quant_data
+.venv/
+__pycache__/
+*.pyc
+
+/.*
+*.synctex.gz

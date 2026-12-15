@@ -1,0 +1,593 @@
+\documentclass[aspectratio=169]{beamer}
+
+% ==================== ШРИФТЫ (XeLaTeX) ====================
+\usepackage{fontspec}
+\setmainfont{CMU Serif}
+\setsansfont{CMU Sans Serif}
+\setmonofont{Consolas}
+
+% ==================== ЯЗЫКИ ====================
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+
+\newfontfamily{\cyrillicfont}{CMU Serif}
+\newfontfamily{\cyrillicfontsf}{CMU Sans Serif}
+\newfontfamily{\cyrillicfonttt}{Consolas}
+
+% ==================== ПАКЕТЫ ====================
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% ==================== ЦВЕТА ====================
+\definecolor{navy}{HTML}{102A43}
+\definecolor{steel}{HTML}{1F4E79}
+\definecolor{crimson}{HTML}{B91C1C}
+\definecolor{lightbg}{HTML}{F4F6F9}
+\definecolor{midgray}{HTML}{627D98}
+
+% ==================== ТЕМА ====================
+\usetheme{default}
+
+\setbeamercolor{normal text}{fg=navy!92!black,bg=white}
+\setbeamercolor{structure}{fg=steel}
+\setbeamercolor{alerted text}{fg=crimson}
+\setbeamercolor{headline}{fg=white,bg=navy}
+\setbeamercolor{frametitle}{fg=navy,bg=white}
+\setbeamercolor{title}{fg=white,bg=navy}
+\setbeamercolor{subtitle}{fg=white!85!navy}
+\setbeamercolor{author}{fg=navy}
+\setbeamercolor{date}{fg=midgray}
+\setbeamercolor{footline}{fg=midgray,bg=white}
+
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamerfont{subtitle}{size=\normalsize}
+\setbeamerfont{author}{size=\large,series=\bfseries}
+\setbeamerfont{footline}{size=\normalsize}
+
+% Верхняя полоса: раздел + короткое название
+\setbeamertemplate{headline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=0.36cm,dp=0.16cm,leftskip=0.6cm,rightskip=0.6cm]{headline}
+    \usebeamerfont{headline}\fontsize{7.5}{9}\selectfont
+    \insertsection \hfill \insertshorttitle
+  \end{beamercolorbox}%
+}
+
+% Заголовок слайда с красной линией
+\setbeamertemplate{frametitle}{%
+  \vspace*{0.16cm}
+  \begin{beamercolorbox}[wd=\paperwidth,ht=0.78cm,dp=0.22cm,leftskip=0.6cm,rightskip=0.6cm]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+  \end{beamercolorbox}%
+  \vspace{-0.22cm}
+  \textcolor{crimson}{\rule{\paperwidth}{2pt}}\par
+  \vspace{-0.16cm}
+  \textcolor{lightbg}{\rule{\paperwidth}{1.2pt}}\par
+}
+
+% ---- Нижняя строка: только номер слайда ----
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=\paperwidth,ht=2.8ex,dp=1.4ex,rightskip=0.7cm]{footline}%
+      \hfill{\usebeamerfont{footline}\insertframenumber{} / \inserttotalframenumber}%
+    \end{beamercolorbox}%
+  }%
+}
+
+% Маркеры
+\setbeamertemplate{itemize item}{\color{crimson}\small$\blacktriangleright$}
+\setbeamertemplate{itemize subitem}{\color{steel}\tiny$\bullet$}
+\setbeamertemplate{enumerate item}{\color{crimson}\bfseries\insertenumlabel.}
+\setbeamertemplate{navigation symbols}{}
+
+% ==================== ТИТУЛЬНЫЙ СЛАЙД ====================
+\setbeamertemplate{title page}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[white] (current page.south west) rectangle (current page.north east);
+    \fill[navy] (current page.north west) rectangle ([yshift=-4.3cm]current page.north east);
+    \fill[crimson] ([yshift=-4.3cm]current page.north west) rectangle ([yshift=-4.42cm]current page.north east);
+    \fill[lightbg] ([yshift=0.55cm]current page.south west) rectangle ([yshift=0.62cm]current page.south east);
+
+    \node[
+      anchor=north west,
+      text width=\paperwidth-1.6cm,
+      align=left,
+      text=white
+    ] at ([xshift=0.8cm, yshift=-0.75cm]current page.north west) {%
+      {\usebeamerfont{title}\inserttitle\par}
+      \vspace{0.25cm}
+      {\usebeamerfont{subtitle}\color{white!85!navy}\insertsubtitle\par}
+    };
+
+    \node[
+      anchor=north west,
+      text width=\paperwidth-1.6cm,
+      align=left,
+      text=navy
+    ] at ([xshift=0.8cm, yshift=-5.25cm]current page.north west) {%
+      {\usebeamerfont{author}\insertauthor\par}
+    };
+  \end{tikzpicture}%
+}
+
+% ==================== ЗАЩИТНЫЕ МАКРОСЫ ДЛЯ КАРТИНОК ====================
+% Для «Сценариев загрязнения» — большая
+\newcommand{\slideimg}[3][1.0\linewidth]{%
+  \IfFileExists{#2}{%
+    \includegraphics[width=#1,height=0.76\textheight,keepaspectratio]{#2}%
+  }{%
+    \fcolorbox{midgray}{lightbg}{\parbox[c][3.6cm][c]{0.9\linewidth}{%
+      \centering\scriptsize\texttt{\detokenize{#2}}\\[2pt]файл не найден}}%
+  }\\[-0.5mm]
+  {\scriptsize\color{midgray} #3}%
+}
+
+% Для мотора — почти пол-экрана
+\newcommand{\slideimgtall}[3][1.0\linewidth]{%
+  \IfFileExists{#2}{%
+    \includegraphics[width=#1,height=0.80\textheight,keepaspectratio]{#2}%
+  }{%
+    \fcolorbox{midgray}{lightbg}{\parbox[c][4.0cm][c]{0.9\linewidth}{%
+      \centering\scriptsize\texttt{\detokenize{#2}}\\[2pt]файл не найден}}%
+  }\\[-0.5mm]
+  {\scriptsize\color{midgray} #3}%
+}
+
+% Для графиков результатов
+\newcommand{\biggraph}[2][0.84\textwidth]{%
+  \IfFileExists{#2}{%
+    \includegraphics[width=#1,height=0.58\textheight,keepaspectratio]{#2}%
+  }{%
+    \fcolorbox{midgray}{lightbg}{\parbox[c][3.8cm][c]{0.9\linewidth}{%
+      \centering\scriptsize\texttt{\detokenize{#2}}\\[2pt]файл не найден}}%
+  }%
+}
+
+% ==================== МЕТАДАННЫЕ ====================
+\title[KF vs CorrKF]{Сравнительное исследование классического и робастного фильтров Калмана}
+\subtitle{при оценивании температуры электродвигателя в условиях измерительных выбросов}
+\author[Кострикин, Рябко]{Кострикин Андрей, Рябко Владислав}
+\date{}
+
+\begin{document}
+
+% ---------- Титульный слайд ----------
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+% ================== ВВЕДЕНИЕ ==================
+\section{Введение}
+
+\begin{frame}{Актуальность}
+  \begin{itemize}
+    \item Температура обмотки статора — ключевой эксплуатационный параметр
+    \item Перегрев изоляции снижает надёжность и срок службы двигателя
+    \item Реальные измерения содержат шум, импульсные помехи и выбросы
+    \item Классический KF оптимален при гауссовских шумах, но чувствителен к крупным выбросам
+    \item Критерий максимальной коррентропии (MCC) — способ повысить робастность
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Цель и задачи}
+  \textbf{Цель:} сравнить классический KF и коррентропийный CorrKF при оценивании температуры обмотки статора PMSM.
+
+  \medskip
+  \textbf{Задачи:}
+  \begin{enumerate}
+    \item подготовить временные профили измерений и определить переменные;
+    \item построить упрощённую дискретную тепловую модель и оценить её параметры по МНК;
+    \item реализовать KF и CorrKF при одинаковых модели и входных данных;
+    \item сформировать сценарии загрязнения с разными типами и частотами выбросов;
+    \item исследовать влияние параметра ширины ядра $\sigma$;
+    \item сравнить точность и вычислительные затраты на отложенных профилях.
+  \end{enumerate}
+\end{frame}
+
+% ================== ДАННЫЕ И МОДЕЛЬ ==================
+\section{Данные и тепловая модель}
+
+\begin{frame}{Набор данных и постановка задачи}
+  \begin{columns}[c]
+    \begin{column}{0.40\textwidth}
+      \footnotesize
+      \setlength{\parskip}{0pt}
+      \setlength{\abovedisplayskip}{0pt}
+      \setlength{\belowdisplayskip}{0pt}
+      Открытый датасет \emph{Electric Motor Temperature} (Kaggle):
+      \begin{itemize}\setlength{\itemsep}{2pt}
+        \item оцениваемая величина: $T_k$ — температура обмотки статора;
+        \item входы: $T_{\text{coolant},k}$, $i_{d,k}$, $i_{q,k}$;
+        \item прокси нагрузки: $P_{\mathrm{proxy},k} = i_{d,k}^{2} + i_{q,k}^{2}$;
+        \item разделение по профилям: 70\% / 15\% / 15\%;
+        \item выбросы добавляются к копии ряда.
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.57\textwidth}
+      \centering
+      \slideimgtall[1.0\linewidth]{pics/motor.jpeg}{Устройство PMSM}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Непрерывная тепловая модель}
+  Модель сосредоточенной теплоёмкости:
+  \[
+    C_{\mathrm{th}}\frac{dT(t)}{dt}
+    =
+    P_{\mathrm{loss}}(t)
+    -
+    \frac{T(t)-T_{\text{amb}}(t)}{R_{\mathrm{th}}},
+  \]
+  \begin{itemize}
+    \item $C_{\mathrm{th}}$ — эффективная тепловая ёмкость;
+    \item $R_{\mathrm{th}}$ — эффективное тепловое сопротивление;
+    \item $P_{\mathrm{loss}}$ — тепловые потери.
+  \end{itemize}
+
+  \medskip
+  \textit{Используется для физической интерпретации; для фильтрации строится эмпирическая дискретная модель.}
+\end{frame}
+
+\begin{frame}{Дискретная идентифицированная модель}
+  \[
+    \boxed{\,T_{k+1} = aT_k + bT_{\mathrm{coolant},k} + cP_{\mathrm{proxy},k} + d + w_k\,}
+  \]
+  Параметры $\theta = [a,\;b,\;c,\;d]^T$ оцениваются по МНК:
+  \[
+    \hat{\theta} = \arg\min_\theta \|X\theta - Y\|_2^2.
+  \]
+  Форма пространства состояний:
+  \[
+    x_{k+1} = Ax_k + Bu_k + d + w_k,
+    \qquad
+    y_k = Hx_k + v_k,
+    \qquad H = 1.
+  \]
+\end{frame}
+
+% ================== АЛГОРИТМЫ ==================
+\section{Алгоритмы фильтрации}
+
+\begin{frame}{Классический фильтр Калмана (KF)}
+  \textbf{Прогноз:}
+  \begin{align*}
+    \hat{T}_{k+1|k} &= a\hat{T}_{k|k} + bT_{\text{coolant},k} + cP_{\mathrm{proxy},k} + d,\\
+    P_{k+1|k} &= a^2 P_{k|k} + Q.
+  \end{align*}
+
+  \textbf{Инновация, коэффициент и коррекция:}
+  \begin{align*}
+    e_{k+1} &= y_{k+1} - \hat{T}_{k+1|k}, \qquad S_{k+1} = P_{k+1|k} + R,\\
+    K_{k+1} &= \frac{P_{k+1|k}}{S_{k+1}},\\
+    \hat{T}_{k+1|k+1} &= \hat{T}_{k+1|k} + K_{k+1} e_{k+1},\\
+    P_{k+1|k+1} &= (1 - K_{k+1}) P_{k+1|k}.
+  \end{align*}
+\end{frame}
+
+\begin{frame}{Критерий максимальной коррентропии (MCC)}
+  Гауссово ядро:
+  \[
+    G_\sigma(e) = \exp\left(-\frac{e^2}{2\sigma^2}\right).
+  \]
+  Нормированная инновация и коррентропийный вес:
+  \[
+    \nu_{k+1} = \frac{e_{k+1}}{\sqrt{S_{k+1}}},
+    \qquad
+    \omega_{k+1}
+    =
+    \exp\left(-\frac{\nu_{k+1}^2}{2\sigma^2}\right)
+    =
+    \exp\left(-\frac{e_{k+1}^2}{2\sigma^2 S_{k+1}}\right).
+  \]
+  \begin{itemize}
+    \item большие ошибки $\Rightarrow$ малый вес $\omega$;
+    \item малые ошибки $\Rightarrow$ вес $\omega \approx 1$.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Гауссово ядро при различных $\sigma$}
+  \begin{center}
+    \begin{tikzpicture}
+      \begin{axis}[
+        width=11cm,
+        height=5.2cm,
+        xlabel={$e$},
+        ylabel={$G_\sigma(e)$},
+        xmin=-5, xmax=5,
+        ymin=0, ymax=1.05,
+        grid=both,
+        grid style={line width=.1pt, draw=gray!20},
+        major grid style={line width=.2pt, draw=gray!40},
+        legend pos=north east,
+        samples=200,
+        domain=-5:5,
+        thick,
+        legend style={font=\footnotesize, fill=white, draw=midgray!40}
+      ]
+        \addplot[steel] {exp(-x^2/(2*0.5^2))};
+        \addlegendentry{$\sigma=0.5$}
+        \addplot[crimson] {exp(-x^2/(2*1^2))};
+        \addlegendentry{$\sigma=1$}
+        \addplot[green!55!black] {exp(-x^2/(2*2^2))};
+        \addlegendentry{$\sigma=2$}
+        \addplot[black] {exp(-x^2/(2*3^2))};
+        \addlegendentry{$\sigma=3$}
+      \end{axis}
+    \end{tikzpicture}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Коррекция с эффективной дисперсией}
+  Эффективная дисперсия измерения:
+  \[
+    R_{\mathrm{eff},k+1} = \frac{R}{\omega_{k+1}} \geq R.
+  \]
+  Коэффициент коррекции и обновление:
+  \begin{align*}
+    K_k^{(c)} &= \frac{P_{k|k-1}}{P_{k|k-1} + R_{\mathrm{eff},k}},\\
+    \hat{T}_{k|k}^{(c)} &= \hat{T}_{k|k-1} + K_k^{(c)} e_k,\\
+    P_{k|k}^{(c)} &= (1 - K_k^{(c)}) P_{k|k-1}.
+  \end{align*}
+  Прогноз совпадает с KF; различие — в обработке инновации на шаге коррекции.
+\end{frame}
+
+\begin{frame}{Настройка параметра ширины ядра $\sigma$}
+  \begin{itemize}
+    \item $\sigma \to \infty$: $\omega_k \to 1$, CorrKF $\to$ KF;
+    \item $\sigma \to 0$: сильное подавление больших инноваций;
+    \item слишком малое $\sigma$: подавление и полезных измерений.
+  \end{itemize}
+
+  \medskip
+  \textbf{Диапазон поиска:} $\sigma \in \{1,\;2,\;3,\;5,\;7,\;20\}$.
+
+  \medskip
+  Выбор $\sigma$ — \textbf{только по валидационной выборке}.
+\end{frame}
+
+% ================== ОЦЕНИВАНИЕ ПАРАМЕТРОВ ==================
+\section{Оценивание параметров и настройка шумов}
+
+\begin{frame}{Начальные условия и дисперсия $Q$}
+  \textbf{Инициализация (одинаково для KF и CorrKF):}
+  \[
+    \hat{x}_0 = y_0,
+    \qquad
+    P_0 = 10,
+    \qquad
+    \nu_0 = 0,
+    \qquad
+    \omega_0 = 1.
+  \]
+  Первый отсчёт используется только для инициализации.
+
+  \medskip
+  \textbf{Процессная дисперсия} по остаткам регрессии:
+  \[
+    e_k = T_{k+1} - \bigl(aT_k + bT_{\text{coolant},k} + cP_{\mathrm{proxy},k} + d\bigr),
+  \]
+  \[
+    \boxed{\,Q = \max\left(\frac{1}{N}\sum_{k=1}^{N} e_k^2,\; Q_{\mathrm{floor}}\right),\quad Q_{\mathrm{floor}} = 10^{-6}\,}
+  \]
+  Начиная со второго отсчёта оба фильтра используют одинаковые $a,b,c,d$, входы, $Q$, базовое $R$.
+\end{frame}
+
+% ================== МЕТОДИКА ==================
+\section{Методика эксперимента}
+
+\begin{frame}{Сценарии загрязнения}
+  \begin{columns}[c]
+    \begin{column}{0.38\textwidth}
+      \footnotesize
+      \setlength{\abovedisplayskip}{2pt}
+      \setlength{\belowdisplayskip}{2pt}
+      Доли загрязнённых отсчётов:
+      \[
+        p \in \{0,\;0.01,\;0.03,\;0.05,\;0.10,\;0.20\}.
+      \]
+      \textbf{Типы загрязнения:}
+      \begin{enumerate}\setlength{\itemsep}{2pt}
+        \item импульсные выбросы;
+        \item гауссовская смесь;
+        \item тяжёлые хвосты (Стьюдент).
+      \end{enumerate}
+    \end{column}
+    \begin{column}{0.60\textwidth}
+      \centering
+      \slideimg[1.0\linewidth]{pics/new_noises.png}{Типы искажений и шума}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Условия сравнения и метрики качества}
+  \textbf{Одинаковые условия для KF и CorrKF:}
+  \begin{itemize}
+    \item одна и та же модель и коэффициенты $a,b,c,d$;
+    \item одинаковые входы и начальные условия;
+    \item один и тот же загрязнённый измерительный ряд;
+    \item сопоставимые $Q$ и базовое $R$.
+  \end{itemize}
+
+  \medskip
+  \textbf{Метрика RMSE} для $N$ отсчётов:
+  \[
+    \mathrm{RMSE}
+    =
+    \sqrt{\frac{1}{N}\sum_{k=1}^{N}
+    \bigl(\hat{T}_k - T_k^{\mathrm{ref}}\bigr)^2}.
+  \]
+  Дополнительно: время выполнения алгоритма.
+\end{frame}
+
+% ================== РЕЗУЛЬТАТЫ ==================
+\section{Результаты экспериментов}
+
+% --- Синтетика (3 графика) ---
+\begin{frame}{Синтетика: гауссовское загрязнение}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contamination.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item CorrKF выигрывает при гауссовском загрязнении при оптимальном $\sigma$.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Синтетика: импульсный шум}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_impulsive.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Импульсные выбросы — наиболее благоприятный для CorrKF сценарий.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Синтетика: шум Стьюдента}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_student_t.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Для шума Стьюдента преимущество коррентропийной коррекции слабее.
+    \item Итоговое значение для синтетики: $\sigma = 3$.
+  \end{itemize}
+\end{frame}
+
+% --- PMSM: чувствительность к sigma (3 графика) ---
+\begin{frame}{PMSM: чувствительность к $\sigma$ — гауссовское загрязнение}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Для гауссовского загрязнения преимущество CorrKF выражено слабо.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{PMSM: чувствительность к $\sigma$ — импульсный шум}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots_sensitivity/rate_RMSE_impulsive.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Для импульсных выбросов умеренное $\sigma$ уменьшает ошибку.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{PMSM: чувствительность к $\sigma$ — шум Стьюдента}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots_sensitivity/rate_RMSE_student_t.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Для шума Стьюдента умеренное $\sigma$ также уменьшает ошибку.
+    \item Итоговое значение для реальных данных: $\sigma = 7$.
+  \end{itemize}
+\end{frame}
+
+% --- PMSM: результаты при sigma=7 (3 графика) ---
+\begin{frame}{PMSM при $\sigma = 7$: гауссовское загрязнение}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots/RMSE_gaussian_contamination.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Гауссовское загрязнение: CorrKF хуже KF (RMSE выше примерно на 15.9\%).
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{PMSM при $\sigma = 7$: импульсный шум}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots/RMSE_impulsive.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Импульсы: CorrKF лучше KF — снижение RMSE около 5.4\%.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{PMSM при $\sigma = 7$: шум Стьюдента}
+  \begin{center}
+    \biggraph[0.82\textwidth]{../results/plots/RMSE_student_t.png}
+  \end{center}
+  \vspace{-2mm}
+  \begin{itemize}\small
+    \item Стьюдент: различие между KF и CorrKF незначительно ($\sim$0.7\%).
+  \end{itemize}
+\end{frame}
+
+% --- Сводная таблица ---
+\begin{frame}{Сравнение времени выполнения}
+  \begin{center}
+    \small
+    \begin{tabular}{lcc}
+      \toprule
+      Тип загрязнения & RMSE (KF / CorrKF) & Время, с (KF / CorrKF) \\
+      \midrule
+      \texttt{gaussian\_contamination} & 0.022626 / 0.026227 & 0.026311 / 0.109781 \\
+      \texttt{impulsive}               & 0.063419 / 0.059972 & 0.026294 / 0.110365 \\
+      \texttt{student\_t}              & 0.027482 / 0.027294 & 0.026179 / 0.108596 \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+
+  \medskip
+  CorrKF требует примерно \textbf{в 4.2 раза больше времени}, чем KF.
+
+  \medskip
+  \begin{itemize}
+    \item импульсы: RMSE $\downarrow$ на $\sim$5.4\%;
+    \item гауссовское загрязнение: RMSE $\uparrow$ на $\sim$15.9\%;
+    \item Стьюдент: различие $\sim$0.7\%.
+  \end{itemize}
+\end{frame}
+
+% ================== ОГРАНИЧЕНИЯ И ЗАКЛЮЧЕНИЕ ==================
+\section{Ограничения и заключение}
+
+\begin{frame}{Ограничения исследования}
+  \begin{itemize}
+    \item упрощённая эмпирическая модель (не полная физика PMSM);
+    \item $i_d^2 + i_q^2$ не эквивалентно полным потерям;
+    \item исходный сигнал — операционный эталон, не истинная температура;
+    \item результат зависит от $\sigma$, $Q$, $R$, типа и доли выбросов;
+    \item эффективная дисперсия — одна из возможных реализаций CorrKF.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Заключение}
+  \begin{itemize}
+    \item проведено сравнение KF и CorrKF на синтетических и реальных данных;
+    \item построена дискретная тепловая модель по МНК;
+    \item рассмотрены три типа загрязнения;
+    \item \textbf{гипотеза подтверждена частично:}
+    \begin{itemize}
+      \item CorrKF повышает устойчивость при импульсных выбросах;
+      \item эффективность зависит от статистики шума и $\sigma$;
+      \item безусловного превосходства CorrKF нет.
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[lightbg] (current page.south west) rectangle (current page.north east);
+    \fill[navy] (current page.north west) rectangle ([yshift=-0.35cm]current page.north east);
+    \fill[crimson] (current page.south west) rectangle ([yshift=0.35cm]current page.south east);
+  \end{tikzpicture}
+  \vfill
+  \begin{center}
+    {\Huge\bfseries\color{navy} Спасибо за внимание!}
+  \end{center}
+  \vfill
+\end{frame}
+
+\end{document}

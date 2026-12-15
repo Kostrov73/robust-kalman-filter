@@ -126,7 +126,6 @@ def plot_summary_vs_rate(
                 )
 
             ax.set(
-                title=f"{metric} vs доля выбросов ({noise_type}, σ={sigma_val:g})",
                 xlabel="Доля выбросов, %",
                 ylabel=metric,
             )
@@ -182,7 +181,6 @@ def plot_sensitivity_to_sigma(
             )
 
         ax.set(
-            title=f"Сравнение {rmse_col}: Correntropy-KF (σ={sigma_val:g}) vs KF ({noise_type})",
             xlabel="Доля выбросов, %",
             ylabel=rmse_col,
         )

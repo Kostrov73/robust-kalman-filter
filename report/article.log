@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.9.17)  16 DEC 2026 01:07
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.9.17)  16 DEC 2026 03:38
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -480,7 +480,27 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
 \Hy@SectionHShift=\skip60
-) (w:/Programs/texlive/2026/texmf-dist/tex/latex/pgfplots/pgfplots.sty
+) (w:/Programs/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(w:/Programs/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen258
+\captionmargin=\dimen259
+\caption@leftmargin=\dimen260
+\caption@rightmargin=\dimen261
+\caption@width=\dimen262
+\caption@indent=\dimen263
+\caption@parindent=\dimen264
+\caption@hangindent=\dimen265
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count338
+\c@continuedfloat=\count339
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+)
+(w:/Programs/texlive/2026/texmf-dist/tex/latex/pgfplots/pgfplots.sty
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex
 )
 Package: pgfplots 2025/08/14 v1.18.2 Data Visualization (1.18.2)
@@ -490,8 +510,8 @@ Package: pgfplots 2025/08/14 v1.18.2 Data Visualization (1.18.2)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.t
 ex
 \pgfutil@everybye=\toks29
-\pgfutil@tempdima=\dimen258
-\pgfutil@tempdimb=\dimen259
+\pgfutil@tempdima=\dimen266
+\pgfutil@tempdimb=\dimen267
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.de
 f
@@ -517,26 +537,26 @@ Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 ltered.code.tex
 \pgfkeys@tmptoks=\toks32
 ))
-\pgf@x=\dimen260
-\pgf@y=\dimen261
-\pgf@xa=\dimen262
-\pgf@ya=\dimen263
-\pgf@xb=\dimen264
-\pgf@yb=\dimen265
-\pgf@xc=\dimen266
-\pgf@yc=\dimen267
-\pgf@xd=\dimen268
-\pgf@yd=\dimen269
+\pgf@x=\dimen268
+\pgf@y=\dimen269
+\pgf@xa=\dimen270
+\pgf@ya=\dimen271
+\pgf@xb=\dimen272
+\pgf@yb=\dimen273
+\pgf@xc=\dimen274
+\pgf@yc=\dimen275
+\pgf@xd=\dimen276
+\pgf@yd=\dimen277
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count338
-\c@pgf@countb=\count339
-\c@pgf@countc=\count340
-\c@pgf@countd=\count341
+\c@pgf@counta=\count340
+\c@pgf@countb=\count341
+\c@pgf@countc=\count342
+\c@pgf@countd=\count343
 \t@pgf@toka=\toks33
 \t@pgf@tokb=\toks34
 \t@pgf@tokc=\toks35
-\pgf@sys@id@count=\count342
+\pgf@sys@id@count=\count344
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
@@ -555,13 +575,13 @@ File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
 pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )
-\pgfsys@objnum=\count343
+\pgfsys@objnum=\count345
 )))
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath
 .code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfsyssoftpath@smallbuffer@items=\count344
-\pgfsyssoftpath@bigbuffer@items=\count345
+\pgfsyssoftpath@smallbuffer@items=\count346
+\pgfsyssoftpath@bigbuffer@items=\count347
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol
 .code.tex
@@ -592,8 +612,8 @@ Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.te
 x
-\pgfmath@dimen=\dimen270
-\pgfmath@count=\count346
+\pgfmath@dimen=\dimen278
+\pgfmath@count=\count348
 \pgfmath@box=\box62
 \pgfmath@toks=\toks36
 \pgfmath@stack@operand=\toks37
@@ -620,37 +640,37 @@ gerarithmetics.code.tex)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count347
+\c@pgfmathroundto@lastzeros=\count349
 )) (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.c
 ode.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@picminx=\dimen271
-\pgf@picmaxx=\dimen272
-\pgf@picminy=\dimen273
-\pgf@picmaxy=\dimen274
-\pgf@pathminx=\dimen275
-\pgf@pathmaxx=\dimen276
-\pgf@pathminy=\dimen277
-\pgf@pathmaxy=\dimen278
-\pgf@xx=\dimen279
-\pgf@xy=\dimen280
-\pgf@yx=\dimen281
-\pgf@yy=\dimen282
-\pgf@zx=\dimen283
-\pgf@zy=\dimen284
+\pgf@picminx=\dimen279
+\pgf@picmaxx=\dimen280
+\pgf@picminy=\dimen281
+\pgf@picmaxy=\dimen282
+\pgf@pathminx=\dimen283
+\pgf@pathmaxx=\dimen284
+\pgf@pathminy=\dimen285
+\pgf@pathmaxy=\dimen286
+\pgf@xx=\dimen287
+\pgf@xy=\dimen288
+\pgf@yx=\dimen289
+\pgf@yy=\dimen290
+\pgf@zx=\dimen291
+\pgf@zy=\dimen292
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathcons
 truct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@path@lastx=\dimen285
-\pgf@path@lasty=\dimen286
+\pgf@path@lastx=\dimen293
+\pgf@path@lasty=\dimen294
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusag
 e.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@shorten@end@additional=\dimen287
-\pgf@shorten@start@additional=\dimen288
+\pgf@shorten@end@additional=\dimen295
+\pgf@shorten@start@additional=\dimen296
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.c
 ode.tex
@@ -658,19 +678,19 @@ File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfpic=\box63
 \pgf@hbox=\box64
 \pgf@layerbox@main=\box65
-\pgf@picture@serial@count=\count348
+\pgf@picture@serial@count=\count350
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphics
 tate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgflinewidth=\dimen289
+\pgflinewidth=\dimen297
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransfor
 mations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@pt@x=\dimen290
-\pgf@pt@y=\dimen291
-\pgf@pt@temp=\dimen292
+\pgf@pt@x=\dimen298
+\pgf@pt@y=\dimen299
+\pgf@pt@temp=\dimen300
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.co
 de.tex
@@ -687,14 +707,14 @@ File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.c
 ode.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfarrowsep=\dimen293
+\pgfarrowsep=\dimen301
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.co
 de.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@max=\dimen294
-\pgf@sys@shading@range@num=\count349
-\pgf@shadingcount=\count350
+\pgf@max=\dimen302
+\pgf@sys@shading@range@num=\count351
+\pgf@shadingcount=\count352
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.co
 de.tex
@@ -733,8 +753,8 @@ File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 (w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
 n-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@nodesepstart=\dimen295
-\pgf@nodesepend=\dimen296
+\pgf@nodesepstart=\dimen303
+\pgf@nodesepend=\dimen304
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
 n-1-18.sty
@@ -747,8 +767,8 @@ Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
-\pgffor@iter=\dimen297
-\pgffor@skip=\dimen298
+\pgffor@iter=\dimen305
+\pgffor@skip=\dimen306
 \pgffor@stack=\toks39
 \pgffor@toks=\toks40
 ))
@@ -759,34 +779,34 @@ Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotha
 ndlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgf@plot@mark@count=\count351
-\pgfplotmarksize=\dimen299
+\pgf@plot@mark@count=\count353
+\pgfplotmarksize=\dimen307
 )
-\tikz@lastx=\dimen300
-\tikz@lasty=\dimen301
-\tikz@lastxsaved=\dimen302
-\tikz@lastysaved=\dimen303
-\tikz@lastmovetox=\dimen304
-\tikz@lastmovetoy=\dimen305
-\tikzleveldistance=\dimen306
-\tikzsiblingdistance=\dimen307
+\tikz@lastx=\dimen308
+\tikz@lasty=\dimen309
+\tikz@lastxsaved=\dimen310
+\tikz@lastysaved=\dimen311
+\tikz@lastmovetox=\dimen312
+\tikz@lastmovetoy=\dimen313
+\tikzleveldistance=\dimen314
+\tikzsiblingdistance=\dimen315
 \tikz@figbox=\box68
 \tikz@figbox@bg=\box69
 \tikz@tempbox=\box70
 \tikz@tempbox@bg=\box71
-\tikztreelevel=\count352
-\tikznumberofchildren=\count353
-\tikznumberofcurrentchild=\count354
-\tikz@fig@count=\count355
+\tikztreelevel=\count354
+\tikznumberofchildren=\count355
+\tikznumberofcurrentchild=\count356
+\tikz@fig@count=\count357
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.co
 de.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-\pgfmatrixcurrentrow=\count356
-\pgfmatrixcurrentcolumn=\count357
-\pgf@matrix@numberofcolumns=\count358
+\pgfmatrixcurrentrow=\count358
+\pgfmatrixcurrentcolumn=\count359
+\pgf@matrix@numberofcolumns=\count360
 )
-\tikz@expandcount=\count359
+\tikz@expandcount=\count361
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
 es/tikzlibrarytopaths.code.tex
@@ -797,9 +817,9 @@ File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \t@pgfplots@toka=\toks41
 \t@pgfplots@tokb=\toks42
 \t@pgfplots@tokc=\toks43
-\pgfplots@tmpa=\dimen308
-\c@pgfplots@coordindex=\count360
-\c@pgfplots@scanlineindex=\count361
+\pgfplots@tmpa=\dimen316
+\c@pgfplots@coordindex=\count362
+\c@pgfplots@scanlineindex=\count363
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneri
 c.code.tex))
@@ -819,13 +839,13 @@ sliststructure.code.tex)
 sliststructureext.code.tex)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
 sarray.code.tex
-\c@pgfplotsarray@tmp=\count362
+\c@pgfplotsarray@tmp=\count364
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
 smatrix.code.tex)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstabl
 eshared.code.tex
-\c@pgfplotstable@counta=\count363
+\c@pgfplotstable@counta=\count365
 \t@pgfplotstable@a=\toks44
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/liststructure/pgfplot
@@ -838,13 +858,13 @@ ata.code.tex))
 b.code.tex)
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplo
 ts.surfshading.code.tex
-\c@pgfplotslibrarysurf@no=\count364
+\c@pgfplotslibrarysurf@no=\count366
 
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplot
 s.surfshading.pgfsys-xetex.def
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplot
 s.surfshading.pgfsys-dvipdfmx.def
-\c@pgfplotslibrarysurf@streamlen=\count365
+\c@pgfplotslibrarysurf@streamlen=\count367
 ))))
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap
 .code.tex
@@ -874,14 +894,14 @@ ex)
 es/tikzlibrarydecorations.code.tex
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduledecoratio
 ns.code.tex
-\pgfdecoratedcompleteddistance=\dimen309
-\pgfdecoratedremainingdistance=\dimen310
-\pgfdecoratedinputsegmentcompleteddistance=\dimen311
-\pgfdecoratedinputsegmentremainingdistance=\dimen312
-\pgf@decorate@distancetomove=\dimen313
-\pgf@decorate@repeatstate=\count366
-\pgfdecorationsegmentamplitude=\dimen314
-\pgfdecorationsegmentlength=\dimen315
+\pgfdecoratedcompleteddistance=\dimen317
+\pgfdecoratedremainingdistance=\dimen318
+\pgfdecoratedinputsegmentcompleteddistance=\dimen319
+\pgfdecoratedinputsegmentremainingdistance=\dimen320
+\pgf@decorate@distancetomove=\dimen321
+\pgf@decorate@repeatstate=\count368
+\pgfdecorationsegmentamplitude=\dimen322
+\pgfdecorationsegmentlength=\dimen323
 )
 \tikz@lib@dec@box=\box72
 )
@@ -895,13 +915,13 @@ es/tikzlibrarydecorations.pathreplacing.code.tex
 ibrarydecorations.pathreplacing.code.tex))
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfpl
 ots.contourlua.code.tex)
-\pgfplots@numplots=\count367
-\pgfplots@xmin@reg=\dimen316
-\pgfplots@xmax@reg=\dimen317
-\pgfplots@ymin@reg=\dimen318
-\pgfplots@ymax@reg=\dimen319
-\pgfplots@zmin@reg=\dimen320
-\pgfplots@zmax@reg=\dimen321
+\pgfplots@numplots=\count369
+\pgfplots@xmin@reg=\dimen324
+\pgfplots@xmax@reg=\dimen325
+\pgfplots@ymin@reg=\dimen326
+\pgfplots@ymax@reg=\dimen327
+\pgfplots@zmin@reg=\dimen328
+\pgfplots@zmax@reg=\dimen329
 )
 (w:/Programs/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
 es/tikzlibraryplotmarks.code.tex
@@ -942,26 +962,26 @@ ext;"
 (./article.aux)
 \openout1 = `article.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 36.
-LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 37.
+LaTeX Font Info:    ... okay on input line 37.
 
 Package fontspec Info: 
 (fontspec)             Adjusting the maths setup (use [no-math] to avoid
@@ -969,59 +989,59 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 36.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 36.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 36.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 36.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 36.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 36.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 36.
-LaTeX Font Info:    Redeclaring math accent \check on input line 36.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 36.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 36.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 36.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 36.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 36.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 37.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 37.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 37.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 37.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 37.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 37.
+LaTeX Font Info:    Redeclaring math accent \check on input line 37.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 37.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 37.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 37.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 37.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 37.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 36.
+(Font)              `operators' in the math version `normal' on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/CMUSerif(0)/m/n on input line 36.
+(Font)                  OT1/cmr/m/n --> TU/CMUSerif(0)/m/n on input line 37.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 36.
+(Font)              `operators' in the math version `bold' on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/CMUSerif(0)/m/n on input line 36.
+(Font)                  OT1/cmr/bx/n --> TU/CMUSerif(0)/m/n on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/CMUSerif(0)/m/n --> TU/CMUSerif(0)/m/n on input line
- 36.
+ 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/CMUSerif(0)/m/it on input line 36.
+(Font)                  OT1/cmr/m/it --> TU/CMUSerif(0)/m/it on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/CMUSerif(0)/b/n on input line 36.
+(Font)                  OT1/cmr/bx/n --> TU/CMUSerif(0)/b/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 36.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/m/n on input line 36.
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/m/n on input line 37.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/CMUSerif(0)/m/n --> TU/CMUSerif(0)/b/n on input line
- 36.
+ 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/CMUSerif(0)/b/it on input line 36.
+(Font)                  OT1/cmr/bx/it --> TU/CMUSerif(0)/b/it on input line 37.
 
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 36.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/b/n on input line 36.
+(Font)                  OT1/cmtt/m/n --> TU/Consolas(0)/b/n on input line 37.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1057,13 +1077,13 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 36.
-Package microtype Info: Applying patch `item' on input line 36.
-Package microtype Info: Applying patch `toc' on input line 36.
-Package microtype Info: Applying patch `eqnum' on input line 36.
-Package microtype Info: Applying patch `footnote' on input line 36.
-Package microtype Info: Applying patch `verbatim' on input line 36.
-LaTeX Info: Redefining \microtypesetup on input line 36.
+LaTeX Info: Redefining \microtypecontext on input line 37.
+Package microtype Info: Applying patch `item' on input line 37.
+Package microtype Info: Applying patch `toc' on input line 37.
+Package microtype Info: Applying patch `eqnum' on input line 37.
+Package microtype Info: Applying patch `footnote' on input line 37.
+Package microtype Info: Applying patch `verbatim' on input line 37.
+LaTeX Info: Redefining \microtypesetup on input line 37.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1075,16 +1095,18 @@ fg
 File: mt-NewComputerModern.cfg 2026/02/26 v1.2 microtype config. file: New Comp
 uter Modern (AT)
 )
-Package hyperref Info: Link coloring OFF on input line 36.
+Package hyperref Info: Link coloring OFF on input line 37.
  (./article.out) (./article.out)
 \@outlinefile=\write4
 \openout4 = `article.out'.
 
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
 
 Package pgfplots notification 'compat/show suggested version=true': document ha
 s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 40.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 41.
 
 (w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -1092,7 +1114,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (w:/Programs/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 40.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 41.
 
 
 (w:/Programs/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -1133,21 +1155,21 @@ Space,Script=Cyrillic].
 File: pics/motor.jpeg Graphic file (type bmp)
 <pics/motor.jpeg>
 
-[2] [3]
-Overfull \hbox (3.63535pt too wide) in paragraph at lines 139--140
+[2]
+Overfull \hbox (3.63535pt too wide) in paragraph at lines 135--136
 []\TU/CMUSerif(1)/m/n/10 В качестве входных переменных модели используются темп
 ература охлаждающей жидкости $\OML/cmm/m/it/10 T[]$\TU/CMUSerif(1)/m/n/10 ,
  []
 
-[4] [5] [6] [7]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 489.
-
-[8]
+[3] [4] [5] [6] [7]
 File: pics/new_noises.png Graphic file (type bmp)
 <pics/new_noises.png>
- [9]
+ [8]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 511.
+
+[9]
 File: ../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contaminatio
 n.png Graphic file (type bmp)
 <../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contamination.png
@@ -1166,15 +1188,15 @@ File: ../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png Graphic
 File: ../results/plots_sensitivity/rate_RMSE_impulsive.png Graphic file (type b
 mp)
 <../results/plots_sensitivity/rate_RMSE_impulsive.png>
+ [12]
 File: ../results/plots_sensitivity/rate_RMSE_student_t.png Graphic file (type b
 mp)
 <../results/plots_sensitivity/rate_RMSE_student_t.png>
- [12]
 File: ../results/plots/RMSE_gaussian_contamination.png Graphic file (type bmp)
 <../results/plots/RMSE_gaussian_contamination.png>
+ [13]
 File: ../results/plots/RMSE_impulsive.png Graphic file (type bmp)
 <../results/plots/RMSE_impulsive.png>
- [13]
 File: ../results/plots/RMSE_student_t.png Graphic file (type bmp)
 <../results/plots/RMSE_student_t.png>
  [14] [15] [16] (./article.aux)
@@ -1183,15 +1205,15 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-05-26>
  ***********
 Package rerunfilecheck Info: File `article.out' has not changed.
-(rerunfilecheck)             Checksum: 14A36CD302CCC7A44D427147422A721E;6799.
+(rerunfilecheck)             Checksum: FD14BA297C9C5F39A1BF94B312E08CD9;6799.
  ) 
 Here is how much of TeX's memory you used:
- 37777 strings out of 468605
- 913047 string characters out of 5448231
- 1611756 words of memory out of 5000000
- 66095 multiletter control sequences out of 15000+600000
+ 39075 strings out of 468605
+ 938283 string characters out of 5448231
+ 1622842 words of memory out of 5000000
+ 67388 multiletter control sequences out of 15000+600000
  636522 words of font info for 142 fonts, out of 8000000 for 9000
  987 hyphenation exceptions out of 8191
- 99i,17n,118p,1222b,2214s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,17n,118p,1222b,2234s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on article.pdf (16 pages).

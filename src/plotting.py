@@ -1,9 +1,6 @@
 
 from pathlib import Path
 
-import matplotlib
-matplotlib.use("Agg")
-
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -80,8 +77,8 @@ def plot_example(
 
     fig.tight_layout()
     fig.savefig(path, dpi=150)
+    plt.show()
     plt.close(fig)
-
     # ---------------------------------
     # Диагностика correntropy-весов
     # ---------------------------------
@@ -170,7 +167,6 @@ def plot_metric_vs_rate(
                 )
 
             ax.set(
-                title=f"{metric}: {outlier_type}",
                 xlabel="Выбросы, %",
                 ylabel=metric
             )
@@ -191,4 +187,4 @@ def plot_metric_vs_rate(
                 dpi=150
             )
 
-            plt.close(fig)
+            plt.show()

@@ -541,7 +541,7 @@ KF и CorrKF должны получать:
     \begin{subfigure}[b]{0.7\textwidth}
         \centering
         \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_gaussian_contamination.png}
-        \caption{Первый график}
+        \caption{Гауссовский шум}
         \label{fig:result1}
     \end{subfigure}
     
@@ -550,7 +550,7 @@ KF и CorrKF должны получать:
     \begin{subfigure}[b]{0.7\textwidth}
         \centering
         \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_impulsive.png}
-        \caption{Второй график}
+        \caption{Импульсный шум}
         \label{fig:result2}
     \end{subfigure}
 
@@ -559,22 +559,134 @@ KF и CorrKF должны получать:
     \begin{subfigure}[b]{0.7\textwidth}
         \centering
         \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic/rate_RMSE_mean_student_t.png}
-        \caption{Третий график}
+        \caption{Шум Стьюдента}
         \label{fig:result3}
     \end{subfigure}
 
-    \caption{Результаты эксперимента на синтетических данных}
+    \caption{Результаты эксперимента по поиску оптимального параметра $\sigma$}
     \label{fig:synthetic_results}
 \end{figure}
 
-Для анализа результатов предусматриваются следующие графики и таблицы:
-\begin{enumerate}[label=\arabic*)]
-  \item временные фрагменты опорной температуры, загрязнённых измерений и оценок двух фильтров;
-  \item зависимости RMSE и MAE от доли выбросов для каждого типа загрязнения;
-  \item временные ряды коррентропийных весов $\omega_k$, показывающие моменты ослабления измерительной коррекции;
-  \item анализ чувствительности к параметру ширины ядра $\sigma$ и параметрам $Q$, $R$;
-  \item сводная таблица точности и времени выполнения на тестовых профилях.
-\end{enumerate}
+По результатам эксперимента был выбран параметр $\sigma$ равный 3. Ниже приведены результаты сравнения KF и CorrKF ($\sigma = 3$):
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic_sigma3/rate_RMSE_mean_gaussian_contamination.png}
+        \caption{Гауссовский шум}
+        \label{fig:result1}
+    \end{subfigure}
+    
+        \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic_sigma3/rate_RMSE_mean_impulsive.png}
+        \caption{Импульсный шум}
+        \label{fig:result2}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/synthetic/plots_synthetic_sigma3/rate_RMSE_mean_student_t.png}
+        \caption{Шум Стьюдента}
+        \label{fig:result3}
+    \end{subfigure}
+
+    \caption{Графики зависимости RMSE от загрязненности данных по типам загрязнения}
+    \label{fig:synthetic_results}
+\end{figure}
+
+ВЫВОД 
+
+\subsection{Результаты эксперимента на реальных данных}
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots_sensitivity/rate_RMSE_gaussian_contamination.png}
+        \caption{Гауссовский шум}
+        \label{fig:result1}
+    \end{subfigure}
+    
+        \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots_sensitivity/rate_RMSE_impulsive.png}
+        \caption{Импульсный шум}
+        \label{fig:result2}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots_sensitivity/rate_RMSE_student_t.png}
+        \caption{Шум Стьюдента}
+        \label{fig:result3}
+    \end{subfigure}
+
+    \caption{Результаты эксперимента по поиску оптимального параметра $\sigma$}
+    \label{fig:synthetic_results}
+\end{figure}
+
+По результатам эксперимента был выбран параметр $\sigma$ равный 7, так как при большом значении параметра CorrKF превращется в обычный KF. Ниже приведены результаты сравнения KF и CorrKF ($\sigma = 7$):
+
+\begin{figure}[H]
+    \centering
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots/RMSE_gaussian_contamination.png}
+        \caption{Гауссовский шум}
+        \label{fig:result1}
+    \end{subfigure}
+    
+        \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots/RMSE_impulsive.png}
+        \caption{Импульсный шум}
+        \label{fig:result2}
+    \end{subfigure}
+
+    \vspace{0.5cm}
+
+    \begin{subfigure}[b]{0.7\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{../results/plots/RMSE_student_t.png}
+        \caption{Шум Стьюдента}
+        \label{fig:result3}
+    \end{subfigure}
+
+    \caption{Графики зависимости RMSE от загрязненности данных по типам загрязнения}
+    \label{fig:synthetic_results}
+\end{figure}
+
+
+\begin{table}[H]
+\centering
+\caption{Средние значения \texttt{RMSE} и времени выполнения для \texttt{KF} и \texttt{CorrKF} по всем долям загрязнений в зависимости от типа загрязнения}
+\label{tab:avg_methods_time_rmse_by_type}
+\small
+\begin{tabular}{lcc}
+\toprule
+Тип загрязнения & \texttt{RMSE} (\texttt{KF} / \texttt{CorrKF}) & Время, с (\texttt{KF} / \texttt{CorrKF}) \\
+\midrule
+\texttt{gaussian\_contamination} & 0.022626 / 0.026227 & 0.026311 / 0.109781 \\
+\texttt{impulsive}               & 0.063419 / 0.059972 & 0.026294 / 0.110365 \\
+\texttt{student\_t}              & 0.027482 / 0.027294 & 0.026179 / 0.108596 \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \section{Ограничения исследования}
 
@@ -588,7 +700,7 @@ KF и CorrKF должны получать:
 
 \section{Заключение}
 
-В статье сформулирована задача сравнения классического фильтра Калмана и коррентропийной модификации CorrKF для оценивания температуры обмотки статора PMSM при наличии измерительных выбросов. Представлены упрощённая тепловая модель, уравнения прогноза и коррекции двух фильтров, а также план экспериментальной проверки на открытых эксплуатационных данных. В коррентропийной модификации используется гауссово ядро с параметром ширины $\sigma$, определяющим степень подавления больших инноваций. Предложенная методика предусматривает разделение данных по профилям, одинаковые условия сравнения, несколько типов загрязнения и набор метрик, отражающих как среднюю ошибку, так и чувствительность к крупным отклонениям. Численные выводы будут сформулированы после реализации экспериментов и анализа тестовых результатов.
+В работе сформулирована задача сравнения классического фильтра Калмана и коррентропийной модификации CorrKF для оценивания температуры обмотки статора PMSM при наличии измерительных выбросов. Представлены упрощённая тепловая модель, уравнения прогноза и коррекции двух фильтров, а также план экспериментальной проверки на открытых эксплуатационных данных. В коррентропийной модификации используется гауссово ядро с параметром ширины $\sigma$, определяющим степень подавления больших инноваций. Предложенная методика предусматривает разделение данных по профилям, одинаковые условия сравнения, несколько типов загрязнения и набор метрик, отражающих как среднюю ошибку, так и чувствительность к крупным отклонениям. Численные выводы будут сформулированы после реализации экспериментов и анализа тестовых результатов.
 
 \begin{thebibliography}{9}
 
@@ -609,7 +721,7 @@ W. Kirgsn.
 \newblock Electric Motor Temperature dataset.
 \newblock Kaggle.
 \newblock \url{https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature}.
-\newblock Дата обращения: указать фактическую дату скачивания.
+\newblock Дата обращения: 15.12.2026.
 
 \end{thebibliography}
 
